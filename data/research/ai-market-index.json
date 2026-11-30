@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T17:57:27.929Z",
+  "generatedAt": "2026-11-30T22:42:07.562Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1046,
+  "totalProducts": 1054,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-11-29T16:21:48.766Z",
+  "lastUpdated": "2026-11-30T09:34:33.644Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
@@ -17,7 +17,7 @@
       "categoryName": "Other",
       "productCount": 228,
       "totalRankPoints": 0,
-      "productShare": 21.8,
+      "productShare": 21.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 131,
+      "productCount": 136,
       "totalRankPoints": 368,
-      "productShare": 12.5,
+      "productShare": 12.9,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 117,
       "totalRankPoints": 0,
-      "productShare": 11.2,
+      "productShare": 11.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -77,7 +77,7 @@
       "categoryName": "Marketing",
       "productCount": 54,
       "totalRankPoints": 0,
-      "productShare": 5.2,
+      "productShare": 5.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "EVO Marketing",
@@ -92,7 +92,7 @@
       "categoryName": "Productivity",
       "productCount": 49,
       "totalRankPoints": 0,
-      "productShare": 4.7,
+      "productShare": 4.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "Notion",
@@ -137,7 +137,7 @@
       "categoryName": "Business",
       "productCount": 33,
       "totalRankPoints": 0,
-      "productShare": 3.2,
+      "productShare": 3.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "Klover",
@@ -150,7 +150,7 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 32,
+      "productCount": 33,
       "totalRankPoints": 0,
       "productShare": 3.1,
       "pointsShare": 0,
@@ -167,7 +167,7 @@
       "categoryName": "Education",
       "productCount": 31,
       "totalRankPoints": 0,
-      "productShare": 3,
+      "productShare": 2.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -180,9 +180,9 @@
     {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 28,
+      "productCount": 30,
       "totalRankPoints": 0,
-      "productShare": 2.7,
+      "productShare": 2.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "Degen Idle",

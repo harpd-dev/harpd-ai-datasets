@@ -7,11 +7,11 @@
     "sourceUrl": "https://harpd.com/rank/",
     "citationUrl": "https://harpd.com/data/",
     "canonicalUrl": "https://harpd.com/rank/",
-    "periodKey": "2026-W48",
-    "periodStart": "2026-11-23T00:00:00.000Z",
-    "periodEnd": "2026-11-30T00:00:00.000Z",
-    "generatedAt": "2026-11-29T17:57:27.618Z",
-    "recordCount": 1046,
+    "periodKey": "2026-W49",
+    "periodStart": "2026-11-30T00:00:00.000Z",
+    "periodEnd": "2026-12-07T00:00:00.000Z",
+    "generatedAt": "2026-11-30T22:42:07.380Z",
+    "recordCount": 1054,
     "note": "Live Harpd Rank board scoped to the current period window. Historical archives: https://harpd.com/rank/history/"
   },
   "products": [
@@ -12566,6 +12566,102 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-11-29T16:21:48.766Z"
+    },
+    {
+      "id": "trellis-2-a53e1427",
+      "name": "TRELLIS 2",
+      "slug": "trellis-2-a53e1427",
+      "url": "https://harpd.com/rank/trellis-2-a53e1427/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1079,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-11-29T18:06:46.724Z"
+    },
+    {
+      "id": "twistavo-cb7365b6",
+      "name": "Twistavo",
+      "slug": "twistavo-cb7365b6",
+      "url": "https://harpd.com/rank/twistavo-cb7365b6/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1080,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-11-30T04:20:47.188Z"
+    },
+    {
+      "id": "text-photo-ai-e3f5e084",
+      "name": "Text Photo AI",
+      "slug": "text-photo-ai-e3f5e084",
+      "url": "https://harpd.com/rank/text-photo-ai-e3f5e084/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1081,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-11-30T04:43:13.446Z"
+    },
+    {
+      "id": "motion-transfer-8cbb68ef",
+      "name": "Motion Transfer",
+      "slug": "motion-transfer-8cbb68ef",
+      "url": "https://harpd.com/rank/motion-transfer-8cbb68ef/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1082,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-11-30T05:56:26.092Z"
+    },
+    {
+      "id": "defeat-ragdolls-powers-wiki-17413252",
+      "name": "Defeat Ragdolls Powers Wiki",
+      "slug": "defeat-ragdolls-powers-wiki-17413252",
+      "url": "https://harpd.com/rank/defeat-ragdolls-powers-wiki-17413252/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1083,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-11-30T06:49:36.999Z"
+    },
+    {
+      "id": "tooextra-ai-b29c7ec4",
+      "name": "TooExtra AI",
+      "slug": "tooextra-ai-b29c7ec4",
+      "url": "https://harpd.com/rank/tooextra-ai-b29c7ec4/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1084,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-11-30T07:20:25.430Z"
+    },
+    {
+      "id": "find-the-anomaly-guide-45f6af0b",
+      "name": "Find the Anomaly Guide",
+      "slug": "find-the-anomaly-guide-45f6af0b",
+      "url": "https://harpd.com/rank/find-the-anomaly-guide-45f6af0b/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1085,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-11-30T07:55:20.537Z"
+    },
+    {
+      "id": "avocadio-e5107388",
+      "name": "Avocadio",
+      "slug": "avocadio-e5107388",
+      "url": "https://harpd.com/rank/avocadio-e5107388/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1086,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-11-30T09:34:33.644Z"
     }
   ]
 }
