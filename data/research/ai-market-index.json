@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T22:42:07.562Z",
+  "generatedAt": "2026-12-02T07:01:11.546Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1054,
+  "totalProducts": 1068,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-11-30T09:34:33.644Z",
+  "lastUpdated": "2026-12-02T05:24:35.718Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "other",
       "categoryName": "Other",
-      "productCount": 228,
+      "productCount": 230,
       "totalRankPoints": 0,
-      "productShare": 21.6,
+      "productShare": 21.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 136,
+      "productCount": 142,
       "totalRankPoints": 368,
-      "productShare": 12.9,
+      "productShare": 13.3,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 117,
       "totalRankPoints": 0,
-      "productShare": 11.1,
+      "productShare": 11,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -62,7 +62,7 @@
       "categoryName": "Agents",
       "productCount": 66,
       "totalRankPoints": 0,
-      "productShare": 6.3,
+      "productShare": 6.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Claude",
@@ -75,7 +75,7 @@
     {
       "category": "marketing",
       "categoryName": "Marketing",
-      "productCount": 54,
+      "productCount": 55,
       "totalRankPoints": 0,
       "productShare": 5.1,
       "pointsShare": 0,
@@ -107,7 +107,7 @@
       "categoryName": "SEO",
       "productCount": 48,
       "totalRankPoints": 0,
-      "productShare": 4.6,
+      "productShare": 4.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "Semrush",
@@ -120,7 +120,7 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 46,
+      "productCount": 47,
       "totalRankPoints": 0,
       "productShare": 4.4,
       "pointsShare": 0,
@@ -163,6 +163,21 @@
       "boardUrl": "https://harpd.com/rank/category/design/"
     },
     {
+      "category": "games",
+      "categoryName": "Games",
+      "productCount": 32,
+      "totalRankPoints": 0,
+      "productShare": 3,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Degen Idle",
+        "slug": "degen-idle",
+        "url": "https://harpd.com/rank/degen-idle/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/games/"
+    },
+    {
       "category": "education",
       "categoryName": "Education",
       "productCount": 31,
@@ -178,26 +193,11 @@
       "boardUrl": "https://harpd.com/rank/category/education/"
     },
     {
-      "category": "games",
-      "categoryName": "Games",
-      "productCount": 30,
-      "totalRankPoints": 0,
-      "productShare": 2.8,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Degen Idle",
-        "slug": "degen-idle",
-        "url": "https://harpd.com/rank/degen-idle/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/games/"
-    },
-    {
       "category": "health",
       "categoryName": "Health",
       "productCount": 24,
       "totalRankPoints": 0,
-      "productShare": 2.3,
+      "productShare": 2.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Fuel Log",
@@ -240,9 +240,9 @@
     {
       "category": "directories",
       "categoryName": "Directories",
-      "productCount": 18,
+      "productCount": 19,
       "totalRankPoints": 0,
-      "productShare": 1.7,
+      "productShare": 1.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "Neeed",
@@ -255,9 +255,9 @@
     {
       "category": "sales",
       "categoryName": "Sales",
-      "productCount": 14,
+      "productCount": 15,
       "totalRankPoints": 0,
-      "productShare": 1.3,
+      "productShare": 1.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "AC0.AI",
@@ -317,7 +317,7 @@
       "categoryName": "Crypto",
       "productCount": 8,
       "totalRankPoints": 0,
-      "productShare": 0.8,
+      "productShare": 0.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Orynth",
@@ -332,7 +332,7 @@
       "categoryName": "Security",
       "productCount": 8,
       "totalRankPoints": 0,
-      "productShare": 0.8,
+      "productShare": 0.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Comp AI",
@@ -347,7 +347,7 @@
       "categoryName": "Leaderboards",
       "productCount": 8,
       "totalRankPoints": 0,
-      "productShare": 0.8,
+      "productShare": 0.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Winning",
