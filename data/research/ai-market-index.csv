@@ -1,7 +1,7 @@
 category,categoryName,productCount,totalRankPoints,productShare,pointsShare,topProduct,boardUrl
 other,Other,230,0,21.5,0,"{""name"":""BuildAI.Space"",""slug"":""buildai-space"",""url"":""https://harpd.com/rank/buildai-space/"",""rankPoints"":0}",https://harpd.com/rank/category/other/
 ai-media,AI Media,142,368,13.3,100,"{""name"":""imgkit"",""slug"":""imgkit-86d32f3e"",""url"":""https://harpd.com/rank/imgkit-86d32f3e/"",""rankPoints"":368}",https://harpd.com/rank/category/ai-media/
-developer,Developer,117,0,11,0,"{""name"":""Cursor"",""slug"":""cursor"",""url"":""https://harpd.com/rank/cursor/"",""rankPoints"":0}",https://harpd.com/rank/category/developer/
+developer,Developer,117,0,10.9,0,"{""name"":""Cursor"",""slug"":""cursor"",""url"":""https://harpd.com/rank/cursor/"",""rankPoints"":0}",https://harpd.com/rank/category/developer/
 agents,Agents,66,0,6.2,0,"{""name"":""Claude"",""slug"":""claude"",""url"":""https://harpd.com/rank/claude/"",""rankPoints"":0}",https://harpd.com/rank/category/agents/
 marketing,Marketing,55,0,5.1,0,"{""name"":""EVO Marketing"",""slug"":""evo-marketing"",""url"":""https://harpd.com/rank/evo-marketing/"",""rankPoints"":0}",https://harpd.com/rank/category/marketing/
 productivity,Productivity,49,0,4.6,0,"{""name"":""Notion"",""slug"":""notion"",""url"":""https://harpd.com/rank/notion/"",""rankPoints"":0}",https://harpd.com/rank/category/productivity/
@@ -9,7 +9,7 @@ seo,SEO,48,0,4.5,0,"{""name"":""Semrush"",""slug"":""semrush"",""url"":""https:/
 audio,Audio,47,0,4.4,0,"{""name"":""15Minutes"",""slug"":""15minutes"",""url"":""https://harpd.com/rank/15minutes/"",""rankPoints"":0}",https://harpd.com/rank/category/audio/
 business,Business,33,0,3.1,0,"{""name"":""Klover"",""slug"":""klover"",""url"":""https://harpd.com/rank/klover/"",""rankPoints"":0}",https://harpd.com/rank/category/business/
 design,Design,33,0,3.1,0,"{""name"":""NeoCam"",""slug"":""neocam"",""url"":""https://harpd.com/rank/neocam/"",""rankPoints"":0}",https://harpd.com/rank/category/design/
-games,Games,32,0,3,0,"{""name"":""Degen Idle"",""slug"":""degen-idle"",""url"":""https://harpd.com/rank/degen-idle/"",""rankPoints"":0}",https://harpd.com/rank/category/games/
+games,Games,33,0,3.1,0,"{""name"":""Degen Idle"",""slug"":""degen-idle"",""url"":""https://harpd.com/rank/degen-idle/"",""rankPoints"":0}",https://harpd.com/rank/category/games/
 education,Education,31,0,2.9,0,"{""name"":""1001 Record"",""slug"":""1001-record"",""url"":""https://harpd.com/rank/1001-record/"",""rankPoints"":0}",https://harpd.com/rank/category/education/
 health,Health,24,0,2.2,0,"{""name"":""Fuel Log"",""slug"":""fuel-log"",""url"":""https://harpd.com/rank/fuel-log/"",""rankPoints"":0}",https://harpd.com/rank/category/health/
 hiring,Hiring,23,0,2.2,0,"{""name"":""LATAMHire"",""slug"":""latamhire"",""url"":""https://harpd.com/rank/latamhire/"",""rankPoints"":0}",https://harpd.com/rank/category/hiring/

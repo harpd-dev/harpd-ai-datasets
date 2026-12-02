@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T07:01:11.141Z",
+  "generatedAt": "2026-12-02T07:33:58.774Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1068,
-  "lastUpdated": "2026-12-02T05:24:35.718Z",
+  "count": 1069,
+  "lastUpdated": "2026-12-02T07:09:21.962Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -16026,6 +16026,21 @@
       "updatedAt": "2026-12-02T05:24:35.718Z",
       "website": "https://onehop.ai/",
       "description": "OneHop brings 30+ frontier AI video and image models together in one web studio and OpenAI-compatible API: Wan 3.0 (30% off), Seedance 2.5, Kling 4.0, MAGI-2, MiniMax H3, Nano Banana 4K & GPT Image 2.6, plus leading chat LLMs on one pay-as-you-go balance.",
+      "productType": null
+    },
+    {
+      "id": "friend-advent-calendar-20a239dd",
+      "name": "Friend Advent Calendar",
+      "slug": "friend-advent-calendar-20a239dd",
+      "url": "https://harpd.com/rank/friend-advent-calendar-20a239dd/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1101,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-02T07:09:21.962Z",
+      "website": "https://friendadventcalendar.org/",
+      "description": "Make a free advent calendar with friends: share one link, friends wrap 24 gifts on your tree with notes, and you open one a day from December 1 to 24.",
       "productType": null
     }
   ]

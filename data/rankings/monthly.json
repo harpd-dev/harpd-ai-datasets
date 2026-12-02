@@ -10,8 +10,8 @@
     "periodKey": "2026-12",
     "periodStart": "2026-12-01T00:00:00.000Z",
     "periodEnd": "2027-01-01T00:00:00.000Z",
-    "generatedAt": "2026-12-02T07:01:11.315Z",
-    "recordCount": 1068,
+    "generatedAt": "2026-12-02T07:33:58.902Z",
+    "recordCount": 1069,
     "note": "Live Harpd Rank board scoped to the current period window. Historical archives: https://harpd.com/rank/history/"
   },
   "products": [
@@ -12830,6 +12830,18 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-02T05:24:35.718Z"
+    },
+    {
+      "id": "friend-advent-calendar-20a239dd",
+      "name": "Friend Advent Calendar",
+      "slug": "friend-advent-calendar-20a239dd",
+      "url": "https://harpd.com/rank/friend-advent-calendar-20a239dd/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1101,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-02T07:09:21.962Z"
     }
   ]
 }

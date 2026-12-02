@@ -239,7 +239,7 @@
     },
     {
       "id": "rank:dataset-coverage",
-      "claim": "The Harpd ranking dataset contained 1068 approved products across 28 categories when it was last regenerated (2026-12-02); every record carries its own updatedAt timestamp.",
+      "claim": "The Harpd ranking dataset contained 1069 approved products across 28 categories when it was last regenerated (2026-12-02); every record carries its own updatedAt timestamp.",
       "claimType": "OBSERVED",
       "supported": true,
       "violations": [],
@@ -436,7 +436,7 @@
       {
         "id": "claim:rank:dataset-coverage",
         "type": "CLAIM",
-        "label": "The Harpd ranking dataset contained 1068 approved products across 28 categories when it was last regenerated (2026-12-02); every record carries its own updatedAt timestamp.",
+        "label": "The Harpd ranking dataset contained 1069 approved products across 28 categories when it was last regenerated (2026-12-02); every record carries its own updatedAt timestamp.",
         "meta": {
           "claimType": "OBSERVED",
           "supported": true,

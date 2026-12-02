@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T07:01:11.475Z",
+  "generatedAt": "2026-12-02T07:33:59.005Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "categoryBoards": 28,
   "categoriesWithProducts": 28,
-  "totalProducts": 1068,
-  "lastUpdated": "2026-12-02T05:24:35.718Z",
+  "totalProducts": 1069,
+  "lastUpdated": "2026-12-02T07:09:21.962Z",
   "categories": [
     {
       "slug": "seo",
@@ -171,13 +171,13 @@
       "name": "Games",
       "description": "Explore games, interactive experiences and tools for making or playing them.",
       "url": "https://harpd.com/rank/category/games/",
-      "productCount": 32,
+      "productCount": 33,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-01T23:43:43.510Z"
+      "updatedAt": "2026-12-02T07:09:21.962Z"
     },
     {
       "slug": "education",
