@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T11:43:32.467Z",
+  "generatedAt": "2026-12-04T18:06:59.550Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1088,
+  "count": 1104,
   "scope": "overall",
   "periods": {
     "monthStart": "2026-12-01T00:00:00.000Z",
@@ -14,7 +14,7 @@
     "monthKey": "2026-12",
     "weekKey": "2026-W49"
   },
-  "lastUpdated": "2026-12-03T11:16:15.053Z",
+  "lastUpdated": "2026-12-04T17:47:08.612Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -13072,6 +13072,198 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-03T11:16:15.053Z"
+    },
+    {
+      "id": "magi2ai-158fd245",
+      "name": "magi2ai",
+      "slug": "magi2ai-158fd245",
+      "url": "https://harpd.com/rank/magi2ai-158fd245/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1121,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-03T14:49:44.829Z"
+    },
+    {
+      "id": "advent-for-my-friends-97f2045a",
+      "name": "Advent For My Friends",
+      "slug": "advent-for-my-friends-97f2045a",
+      "url": "https://harpd.com/rank/advent-for-my-friends-97f2045a/",
+      "category": "social",
+      "categoryName": "Social",
+      "rank": 1122,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-03T16:28:06.303Z"
+    },
+    {
+      "id": "k-map-calculator-948f48d9",
+      "name": "K-Map Calculator",
+      "slug": "k-map-calculator-948f48d9",
+      "url": "https://harpd.com/rank/k-map-calculator-948f48d9/",
+      "category": "education",
+      "categoryName": "Education",
+      "rank": 1123,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-03T19:20:25.230Z"
+    },
+    {
+      "id": "vsepr-chart-7c4965aa",
+      "name": "VSEPR Chart",
+      "slug": "vsepr-chart-7c4965aa",
+      "url": "https://harpd.com/rank/vsepr-chart-7c4965aa/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1124,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-03T19:26:47.999Z"
+    },
+    {
+      "id": "ai-music-remover-e134b7fd",
+      "name": "AI Music Remover",
+      "slug": "ai-music-remover-e134b7fd",
+      "url": "https://harpd.com/rank/ai-music-remover-e134b7fd/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1125,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-03T19:27:21.198Z"
+    },
+    {
+      "id": "nowstarring-6f9e78be",
+      "name": "NowStarring",
+      "slug": "nowstarring-6f9e78be",
+      "url": "https://harpd.com/rank/nowstarring-6f9e78be/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1126,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-03T19:27:40.940Z"
+    },
+    {
+      "id": "agent-barn-5919db41",
+      "name": "Agent Barn",
+      "slug": "agent-barn-5919db41",
+      "url": "https://harpd.com/rank/agent-barn-5919db41/",
+      "category": "agents",
+      "categoryName": "Agents",
+      "rank": 1127,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-03T19:37:53.977Z"
+    },
+    {
+      "id": "try-on-up-95e4b357",
+      "name": "Try On Up",
+      "slug": "try-on-up-95e4b357",
+      "url": "https://harpd.com/rank/try-on-up-95e4b357/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1128,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-04T01:12:05.803Z"
+    },
+    {
+      "id": "ai-rap-video-22723261",
+      "name": "AI Rap Video",
+      "slug": "ai-rap-video-22723261",
+      "url": "https://harpd.com/rank/ai-rap-video-22723261/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1129,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-04T01:20:13.456Z"
+    },
+    {
+      "id": "facecoda-811d9f2a",
+      "name": "FaceCoda",
+      "slug": "facecoda-811d9f2a",
+      "url": "https://harpd.com/rank/facecoda-811d9f2a/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1130,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-04T01:49:08.503Z"
+    },
+    {
+      "id": "clean-audio-9bc6f0c2",
+      "name": "Clean Audio",
+      "slug": "clean-audio-9bc6f0c2",
+      "url": "https://harpd.com/rank/clean-audio-9bc6f0c2/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1131,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-04T02:58:52.052Z"
+    },
+    {
+      "id": "ai-photo-editor-9f067fdc",
+      "name": "AI Photo Editor",
+      "slug": "ai-photo-editor-9f067fdc",
+      "url": "https://harpd.com/rank/ai-photo-editor-9f067fdc/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1132,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-04T03:55:28.294Z"
+    },
+    {
+      "id": "whisper-notes-e951b153",
+      "name": "Whisper Notes",
+      "slug": "whisper-notes-e951b153",
+      "url": "https://harpd.com/rank/whisper-notes-e951b153/",
+      "category": "productivity",
+      "categoryName": "Productivity",
+      "rank": 1133,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-04T07:40:45.171Z"
+    },
+    {
+      "id": "ergo-ai-62fb8a52",
+      "name": "ergo ai",
+      "slug": "ergo-ai-62fb8a52",
+      "url": "https://harpd.com/rank/ergo-ai-62fb8a52/",
+      "category": "developer",
+      "categoryName": "Developer",
+      "rank": 1134,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-04T11:41:48.971Z"
+    },
+    {
+      "id": "seed-audio-1-5-f6d2f02e",
+      "name": "Seed Audio 1.5",
+      "slug": "seed-audio-1-5-f6d2f02e",
+      "url": "https://harpd.com/rank/seed-audio-1-5-f6d2f02e/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1135,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-04T15:30:55.352Z"
+    },
+    {
+      "id": "omgirls-4267cb1a",
+      "name": "OMGirls",
+      "slug": "omgirls-4267cb1a",
+      "url": "https://harpd.com/rank/omgirls-4267cb1a/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1136,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-04T17:47:08.612Z"
     }
   ]
 }
