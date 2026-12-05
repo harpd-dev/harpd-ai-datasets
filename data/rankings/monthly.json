@@ -10,8 +10,8 @@
     "periodKey": "2026-12",
     "periodStart": "2026-12-01T00:00:00.000Z",
     "periodEnd": "2027-01-01T00:00:00.000Z",
-    "generatedAt": "2026-12-04T18:06:59.550Z",
-    "recordCount": 1104,
+    "generatedAt": "2026-12-05T18:08:22.419Z",
+    "recordCount": 1114,
     "note": "Live Harpd Rank board scoped to the current period window. Historical archives: https://harpd.com/rank/history/"
   },
   "products": [
@@ -13262,6 +13262,126 @@
       "rankPoints": 0,
       "verified": true,
       "updatedAt": "2026-12-04T17:47:08.612Z"
+    },
+    {
+      "id": "find-my-audio-twin-9516afe5",
+      "name": "Find My Audio Twin",
+      "slug": "find-my-audio-twin-9516afe5",
+      "url": "https://harpd.com/rank/find-my-audio-twin-9516afe5/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1137,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-04T20:11:35.118Z"
+    },
+    {
+      "id": "audio-twin-a91bf029",
+      "name": "Audio Twin",
+      "slug": "audio-twin-a91bf029",
+      "url": "https://harpd.com/rank/audio-twin-a91bf029/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1138,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-05T01:06:21.742Z"
+    },
+    {
+      "id": "layersplit-a93fcf8d",
+      "name": "LayerSplit",
+      "slug": "layersplit-a93fcf8d",
+      "url": "https://harpd.com/rank/layersplit-a93fcf8d/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1139,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-05T01:50:13.947Z"
+    },
+    {
+      "id": "flux3max-io-0c286881",
+      "name": "Flux3Max.io",
+      "slug": "flux3max-io-0c286881",
+      "url": "https://harpd.com/rank/flux3max-io-0c286881/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1140,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-05T02:35:21.889Z"
+    },
+    {
+      "id": "12axes-fbf022ce",
+      "name": "12Axes",
+      "slug": "12axes-fbf022ce",
+      "url": "https://harpd.com/rank/12axes-fbf022ce/",
+      "category": "education",
+      "categoryName": "Education",
+      "rank": 1141,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-05T07:30:59.218Z"
+    },
+    {
+      "id": "picktests-a6391d99",
+      "name": "PickTests",
+      "slug": "picktests-a6391d99",
+      "url": "https://harpd.com/rank/picktests-a6391d99/",
+      "category": "education",
+      "categoryName": "Education",
+      "rank": 1142,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-05T09:01:08.328Z"
+    },
+    {
+      "id": "stivio-ai-1cdd23fb",
+      "name": "Stivio AI",
+      "slug": "stivio-ai-1cdd23fb",
+      "url": "https://harpd.com/rank/stivio-ai-1cdd23fb/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1143,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-05T13:16:45.455Z"
+    },
+    {
+      "id": "saypix-c73e8926",
+      "name": "SayPix",
+      "slug": "saypix-c73e8926",
+      "url": "https://harpd.com/rank/saypix-c73e8926/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1144,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-05T13:16:57.997Z"
+    },
+    {
+      "id": "zapmatte-b4f6786b",
+      "name": "ZapMatte",
+      "slug": "zapmatte-b4f6786b",
+      "url": "https://harpd.com/rank/zapmatte-b4f6786b/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1145,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-05T13:17:00.227Z"
+    },
+    {
+      "id": "gesturesynth-bb906524",
+      "name": "GestureSynth",
+      "slug": "gesturesynth-bb906524",
+      "url": "https://harpd.com/rank/gesturesynth-bb906524/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1146,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-05T16:11:57.358Z"
     }
   ]
 }
