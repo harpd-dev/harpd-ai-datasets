@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T18:08:22.228Z",
+  "generatedAt": "2026-12-06T17:58:21.416Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1114,
-  "lastUpdated": "2026-12-05T16:11:57.358Z",
+  "count": 1118,
+  "lastUpdated": "2026-12-06T15:59:55.255Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -16716,6 +16716,66 @@
       "updatedAt": "2026-12-05T16:11:57.358Z",
       "website": "https://gesturesynth.tools/",
       "description": "GestureSynth turns simple hand shapes into chords right in the browser: pinch to set volume, raise your wrist for pitch, or switch to the keyboard. No account, no install, and camera video stays on your device so you can record and download a short take.",
+      "productType": null
+    },
+    {
+      "id": "hauldb-2452645f",
+      "name": "HaulDB",
+      "slug": "hauldb-2452645f",
+      "url": "https://harpd.com/rank/hauldb-2452645f/",
+      "category": "business",
+      "categoryName": "Business",
+      "rank": 1147,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T02:49:46.608Z",
+      "website": "https://hauldb.com/",
+      "description": "HaulDB is a US trucking company database covering FMCSA-registered corporate carriers across all 50 states and DC, with free no-signup USDOT and MC number lookups and compliant CSV exports.",
+      "productType": null
+    },
+    {
+      "id": "ai-room-design-tool-5fff262e",
+      "name": "AI Room Design Tool",
+      "slug": "ai-room-design-tool-5fff262e",
+      "url": "https://harpd.com/rank/ai-room-design-tool-5fff262e/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1148,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T02:50:26.572Z",
+      "website": "https://airoomdesigntool.com/",
+      "description": "AI Room Design Tool lets homeowners, renters, and interior designers upload a photo of any room to preview realistic furniture, paint colors, and lighting while preserving existing doorways and windows.",
+      "productType": null
+    },
+    {
+      "id": "aura-flex-generator-0fbbab42",
+      "name": "Aura Flex Generator",
+      "slug": "aura-flex-generator-0fbbab42",
+      "url": "https://harpd.com/rank/aura-flex-generator-0fbbab42/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1149,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T04:08:32.972Z",
+      "website": "https://auraflexgenerator.com/",
+      "description": "Make a five-second fashion edit from one portrait. Compare Noir, Golden hour and Flash samples, preview the crop for free, and render a silent vertical MP4 with one paid credit.",
+      "productType": null
+    },
+    {
+      "id": "magi-2-ai-video-generator-magi-2-ai-me-4d3042ce",
+      "name": "Magi 2 AI Video Generator (magi-2-ai.me)",
+      "slug": "magi-2-ai-video-generator-magi-2-ai-me-4d3042ce",
+      "url": "https://harpd.com/rank/magi-2-ai-video-generator-magi-2-ai-me-4d3042ce/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1150,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T15:59:55.255Z",
+      "website": "https://magi-2-ai.me/",
+      "description": "Free magi 2 ai video generator that runs in the browser: a prompt, a photo or up to four reference images become a 5-second 1080p clip with synchronized sound from Sand AI MAGI-2. Two free renders daily, no install. Independent third-party site, not affiliated with Sand AI.",
       "productType": null
     }
   ]

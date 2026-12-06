@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T18:08:22.419Z",
+  "generatedAt": "2026-12-06T17:58:21.806Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1114,
+  "count": 1118,
   "scope": "overall",
   "periods": {
     "monthStart": "2026-12-01T00:00:00.000Z",
@@ -14,7 +14,7 @@
     "monthKey": "2026-12",
     "weekKey": "2026-W49"
   },
-  "lastUpdated": "2026-12-05T16:11:57.358Z",
+  "lastUpdated": "2026-12-06T15:59:55.255Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -13384,6 +13384,54 @@
       "rankPoints": 0,
       "verified": true,
       "updatedAt": "2026-12-05T16:11:57.358Z"
+    },
+    {
+      "id": "hauldb-2452645f",
+      "name": "HaulDB",
+      "slug": "hauldb-2452645f",
+      "url": "https://harpd.com/rank/hauldb-2452645f/",
+      "category": "business",
+      "categoryName": "Business",
+      "rank": 1147,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T02:49:46.608Z"
+    },
+    {
+      "id": "ai-room-design-tool-5fff262e",
+      "name": "AI Room Design Tool",
+      "slug": "ai-room-design-tool-5fff262e",
+      "url": "https://harpd.com/rank/ai-room-design-tool-5fff262e/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1148,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T02:50:26.572Z"
+    },
+    {
+      "id": "aura-flex-generator-0fbbab42",
+      "name": "Aura Flex Generator",
+      "slug": "aura-flex-generator-0fbbab42",
+      "url": "https://harpd.com/rank/aura-flex-generator-0fbbab42/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1149,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T04:08:32.972Z"
+    },
+    {
+      "id": "magi-2-ai-video-generator-magi-2-ai-me-4d3042ce",
+      "name": "Magi 2 AI Video Generator (magi-2-ai.me)",
+      "slug": "magi-2-ai-video-generator-magi-2-ai-me-4d3042ce",
+      "url": "https://harpd.com/rank/magi-2-ai-video-generator-magi-2-ai-me-4d3042ce/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1150,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-06T15:59:55.255Z"
     }
   ]
 }
