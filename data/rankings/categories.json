@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T17:58:21.955Z",
+  "generatedAt": "2026-12-07T22:59:16.406Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "categoryBoards": 28,
   "categoriesWithProducts": 28,
-  "totalProducts": 1118,
-  "lastUpdated": "2026-12-06T15:59:55.255Z",
+  "totalProducts": 1132,
+  "lastUpdated": "2026-12-07T22:34:41.900Z",
   "categories": [
     {
       "slug": "seo",
@@ -41,26 +41,26 @@
       "name": "AI Media",
       "description": "Discover tools for AI images, audio, video and creative media production.",
       "url": "https://harpd.com/rank/category/ai-media/",
-      "productCount": 164,
+      "productCount": 172,
       "rankedProductCount": 1,
       "totalRankPoints": 368,
       "state": "ACTIVE",
       "topRankOpen": false,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-06T15:59:55.255Z"
+      "updatedAt": "2026-12-07T22:34:41.900Z"
     },
     {
       "slug": "marketing",
       "name": "Marketing",
       "description": "Explore products for campaigns, growth, analytics, attribution and customer communication.",
       "url": "https://harpd.com/rank/category/marketing/",
-      "productCount": 55,
+      "productCount": 57,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-01T17:15:13.250Z"
+      "updatedAt": "2026-12-07T20:52:05.734Z"
     },
     {
       "slug": "developer",
@@ -80,13 +80,13 @@
       "name": "Productivity",
       "description": "Explore focused products that help people organize, automate and finish work.",
       "url": "https://harpd.com/rank/category/productivity/",
-      "productCount": 51,
+      "productCount": 53,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-04T07:40:45.171Z"
+      "updatedAt": "2026-12-07T14:16:58.282Z"
     },
     {
       "slug": "people",
@@ -249,13 +249,13 @@
       "name": "Audio",
       "description": "Explore music, podcasting, voice and sound production tools.",
       "url": "https://harpd.com/rank/category/audio/",
-      "productCount": 55,
+      "productCount": 57,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-05T16:11:57.358Z"
+      "updatedAt": "2026-12-07T14:32:47.373Z"
     },
     {
       "slug": "crypto",
