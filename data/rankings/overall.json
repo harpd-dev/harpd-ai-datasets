@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-07T22:59:16.206Z",
+  "generatedAt": "2026-12-08T21:26:28.409Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1132,
+  "count": 1137,
   "scope": "overall",
   "periods": {
     "monthStart": "2026-12-01T00:00:00.000Z",
@@ -14,7 +14,7 @@
     "monthKey": "2026-12",
     "weekKey": "2026-W50"
   },
-  "lastUpdated": "2026-12-07T22:34:41.900Z",
+  "lastUpdated": "2026-12-08T16:11:40.121Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -13600,6 +13600,66 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-07T22:34:41.900Z"
+    },
+    {
+      "id": "image-to-image-ai-generator-205697f8",
+      "name": "Image to Image AI Generator",
+      "slug": "image-to-image-ai-generator-205697f8",
+      "url": "https://harpd.com/rank/image-to-image-ai-generator-205697f8/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1165,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-08T01:24:53.784Z"
+    },
+    {
+      "id": "ai-room-redesign-b0920abb",
+      "name": "AI Room Redesign",
+      "slug": "ai-room-redesign-b0920abb",
+      "url": "https://harpd.com/rank/ai-room-redesign-b0920abb/",
+      "category": "productivity",
+      "categoryName": "Productivity",
+      "rank": 1166,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-08T02:13:23.718Z"
+    },
+    {
+      "id": "mathsolver-tools-a233e9af",
+      "name": "MathSolver.tools",
+      "slug": "mathsolver-tools-a233e9af",
+      "url": "https://harpd.com/rank/mathsolver-tools-a233e9af/",
+      "category": "education",
+      "categoryName": "Education",
+      "rank": 1167,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-08T09:28:05.661Z"
+    },
+    {
+      "id": "ai-nuance-labs-81783db1",
+      "name": "AI Nuance Labs",
+      "slug": "ai-nuance-labs-81783db1",
+      "url": "https://harpd.com/rank/ai-nuance-labs-81783db1/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1168,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-08T13:47:02.377Z"
+    },
+    {
+      "id": "cursive-generator-6c33e2ca",
+      "name": "Cursive Generator",
+      "slug": "cursive-generator-6c33e2ca",
+      "url": "https://harpd.com/rank/cursive-generator-6c33e2ca/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1169,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-08T16:11:40.121Z"
     }
   ]
 }

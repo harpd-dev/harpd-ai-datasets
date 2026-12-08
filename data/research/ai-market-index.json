@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-07T22:59:16.492Z",
+  "generatedAt": "2026-12-08T21:26:28.643Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1132,
+  "totalProducts": 1137,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-07T22:34:41.900Z",
+  "lastUpdated": "2026-12-08T16:11:40.121Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
@@ -17,7 +17,7 @@
       "categoryName": "Other",
       "productCount": 231,
       "totalRankPoints": 0,
-      "productShare": 20.4,
+      "productShare": 20.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 172,
+      "productCount": 174,
       "totalRankPoints": 368,
-      "productShare": 15.2,
+      "productShare": 15.3,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -105,7 +105,7 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 53,
+      "productCount": 54,
       "totalRankPoints": 0,
       "productShare": 4.7,
       "pointsShare": 0,
@@ -135,9 +135,9 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 41,
+      "productCount": 42,
       "totalRankPoints": 0,
-      "productShare": 3.6,
+      "productShare": 3.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "NeoCam",
@@ -146,6 +146,21 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/design/"
+    },
+    {
+      "category": "education",
+      "categoryName": "Education",
+      "productCount": 35,
+      "totalRankPoints": 0,
+      "productShare": 3.1,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "1001 Record",
+        "slug": "1001-record",
+        "url": "https://harpd.com/rank/1001-record/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/education/"
     },
     {
       "category": "business",
@@ -161,21 +176,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/business/"
-    },
-    {
-      "category": "education",
-      "categoryName": "Education",
-      "productCount": 34,
-      "totalRankPoints": 0,
-      "productShare": 3,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "1001 Record",
-        "slug": "1001-record",
-        "url": "https://harpd.com/rank/1001-record/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/education/"
     },
     {
       "category": "games",
