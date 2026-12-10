@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T21:26:28.576Z",
+  "generatedAt": "2026-12-10T00:11:17.059Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "categoryBoards": 28,
   "categoriesWithProducts": 28,
-  "totalProducts": 1137,
-  "lastUpdated": "2026-12-08T16:11:40.121Z",
+  "totalProducts": 1148,
+  "lastUpdated": "2026-12-10T00:04:04.842Z",
   "categories": [
     {
       "slug": "seo",
@@ -28,26 +28,26 @@
       "name": "Agents",
       "description": "Explore agent platforms, autonomous workflows, orchestration tools and practical AI agent products.",
       "url": "https://harpd.com/rank/category/agents/",
-      "productCount": 67,
+      "productCount": 68,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-03T19:37:53.977Z"
+      "updatedAt": "2026-12-09T16:22:28.250Z"
     },
     {
       "slug": "ai-media",
       "name": "AI Media",
       "description": "Discover tools for AI images, audio, video and creative media production.",
       "url": "https://harpd.com/rank/category/ai-media/",
-      "productCount": 174,
+      "productCount": 177,
       "rankedProductCount": 1,
       "totalRankPoints": 368,
       "state": "ACTIVE",
       "topRankOpen": false,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-08T13:47:02.377Z"
+      "updatedAt": "2026-12-09T07:34:42.847Z"
     },
     {
       "slug": "marketing",
@@ -67,13 +67,13 @@
       "name": "Developer",
       "description": "Discover APIs, infrastructure, testing and productivity tools built for software teams.",
       "url": "https://harpd.com/rank/category/developer/",
-      "productCount": 118,
+      "productCount": 121,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-04T11:41:48.971Z"
+      "updatedAt": "2026-12-10T00:04:04.842Z"
     },
     {
       "slug": "productivity",
@@ -106,13 +106,13 @@
       "name": "Design",
       "description": "Discover design tools for interfaces, graphics, prototypes, assets and visual collaboration.",
       "url": "https://harpd.com/rank/category/design/",
-      "productCount": 42,
+      "productCount": 43,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-08T16:11:40.121Z"
+      "updatedAt": "2026-12-09T08:36:08.269Z"
     },
     {
       "slug": "social",
@@ -171,26 +171,26 @@
       "name": "Games",
       "description": "Explore games, interactive experiences and tools for making or playing them.",
       "url": "https://harpd.com/rank/category/games/",
-      "productCount": 33,
-      "rankedProductCount": 0,
-      "totalRankPoints": 0,
-      "state": "LISTED_NO_RP",
-      "topRankOpen": true,
-      "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-02T07:09:21.962Z"
-    },
-    {
-      "slug": "education",
-      "name": "Education",
-      "description": "Discover learning platforms, courses, tutors and study tools for students and educators.",
-      "url": "https://harpd.com/rank/category/education/",
       "productCount": 35,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-08T09:28:05.661Z"
+      "updatedAt": "2026-12-09T03:29:25.430Z"
+    },
+    {
+      "slug": "education",
+      "name": "Education",
+      "description": "Discover learning platforms, courses, tutors and study tools for students and educators.",
+      "url": "https://harpd.com/rank/category/education/",
+      "productCount": 36,
+      "rankedProductCount": 0,
+      "totalRankPoints": 0,
+      "state": "LISTED_NO_RP",
+      "topRankOpen": true,
+      "createdAt": "2026-09-15T00:44:54.170Z",
+      "updatedAt": "2026-12-09T08:12:41.765Z"
     },
     {
       "slug": "health",

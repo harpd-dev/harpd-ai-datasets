@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T21:26:28.643Z",
+  "generatedAt": "2026-12-10T00:11:17.159Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1137,
+  "totalProducts": 1148,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-08T16:11:40.121Z",
+  "lastUpdated": "2026-12-10T00:04:04.842Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
@@ -17,7 +17,7 @@
       "categoryName": "Other",
       "productCount": 231,
       "totalRankPoints": 0,
-      "productShare": 20.3,
+      "productShare": 20.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 174,
+      "productCount": 177,
       "totalRankPoints": 368,
-      "productShare": 15.3,
+      "productShare": 15.4,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -45,9 +45,9 @@
     {
       "category": "developer",
       "categoryName": "Developer",
-      "productCount": 118,
+      "productCount": 121,
       "totalRankPoints": 0,
-      "productShare": 10.4,
+      "productShare": 10.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -60,7 +60,7 @@
     {
       "category": "agents",
       "categoryName": "Agents",
-      "productCount": 67,
+      "productCount": 68,
       "totalRankPoints": 0,
       "productShare": 5.9,
       "pointsShare": 0,
@@ -135,7 +135,7 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 42,
+      "productCount": 43,
       "totalRankPoints": 0,
       "productShare": 3.7,
       "pointsShare": 0,
@@ -150,7 +150,7 @@
     {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 35,
+      "productCount": 36,
       "totalRankPoints": 0,
       "productShare": 3.1,
       "pointsShare": 0,
@@ -161,6 +161,21 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/education/"
+    },
+    {
+      "category": "games",
+      "categoryName": "Games",
+      "productCount": 35,
+      "totalRankPoints": 0,
+      "productShare": 3,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Degen Idle",
+        "slug": "degen-idle",
+        "url": "https://harpd.com/rank/degen-idle/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/games/"
     },
     {
       "category": "business",
@@ -176,21 +191,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/business/"
-    },
-    {
-      "category": "games",
-      "categoryName": "Games",
-      "productCount": 33,
-      "totalRankPoints": 0,
-      "productShare": 2.9,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Degen Idle",
-        "slug": "degen-idle",
-        "url": "https://harpd.com/rank/degen-idle/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/games/"
     },
     {
       "category": "health",
@@ -302,7 +302,7 @@
       "categoryName": "Ecommerce",
       "productCount": 12,
       "totalRankPoints": 0,
-      "productShare": 1.1,
+      "productShare": 1,
       "pointsShare": 0,
       "topProduct": {
         "name": "Four",
@@ -392,7 +392,7 @@
       "categoryName": "Agencies",
       "productCount": 4,
       "totalRankPoints": 0,
-      "productShare": 0.4,
+      "productShare": 0.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Launch Club",
@@ -407,7 +407,7 @@
       "categoryName": "Real Estate",
       "productCount": 4,
       "totalRankPoints": 0,
-      "productShare": 0.4,
+      "productShare": 0.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Homies",

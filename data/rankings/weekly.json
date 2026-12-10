@@ -10,8 +10,8 @@
     "periodKey": "2026-W50",
     "periodStart": "2026-12-07T00:00:00.000Z",
     "periodEnd": "2026-12-14T00:00:00.000Z",
-    "generatedAt": "2026-12-08T21:26:28.409Z",
-    "recordCount": 1137,
+    "generatedAt": "2026-12-10T00:11:16.915Z",
+    "recordCount": 1148,
     "note": "Live Harpd Rank board scoped to the current period window. Historical archives: https://harpd.com/rank/history/"
   },
   "products": [
@@ -13658,6 +13658,138 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-08T16:11:40.121Z"
+    },
+    {
+      "id": "email-validation-61608a30",
+      "name": "Email Validation",
+      "slug": "email-validation-61608a30",
+      "url": "https://harpd.com/rank/email-validation-61608a30/",
+      "category": "developer",
+      "categoryName": "Developer",
+      "rank": 1170,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-09T00:04:03.029Z"
+    },
+    {
+      "id": "nano-banana-3-online-9135df84",
+      "name": "Nano Banana 3 Online",
+      "slug": "nano-banana-3-online-9135df84",
+      "url": "https://harpd.com/rank/nano-banana-3-online-9135df84/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1171,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-09T00:25:54.474Z"
+    },
+    {
+      "id": "video-transcript-66fbbf19",
+      "name": "Video Transcript",
+      "slug": "video-transcript-66fbbf19",
+      "url": "https://harpd.com/rank/video-transcript-66fbbf19/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1172,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-09T00:36:00.672Z"
+    },
+    {
+      "id": "play-small-magic-b4c2e0c8",
+      "name": "Play Small Magic",
+      "slug": "play-small-magic-b4c2e0c8",
+      "url": "https://harpd.com/rank/play-small-magic-b4c2e0c8/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1173,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-09T03:00:12.484Z"
+    },
+    {
+      "id": "stardew-valley-planner-b9bc1d83",
+      "name": "Stardew Valley Planner",
+      "slug": "stardew-valley-planner-b9bc1d83",
+      "url": "https://harpd.com/rank/stardew-valley-planner-b9bc1d83/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1174,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-09T03:29:25.430Z"
+    },
+    {
+      "id": "autodub-ff160e3e",
+      "name": "AutoDub",
+      "slug": "autodub-ff160e3e",
+      "url": "https://harpd.com/rank/autodub-ff160e3e/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1175,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-09T07:34:42.847Z"
+    },
+    {
+      "id": "college-essay-grader-17792292",
+      "name": "College Essay Grader",
+      "slug": "college-essay-grader-17792292",
+      "url": "https://harpd.com/rank/college-essay-grader-17792292/",
+      "category": "education",
+      "categoryName": "Education",
+      "rank": 1176,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-09T08:12:41.765Z"
+    },
+    {
+      "id": "roblox-thumbnail-maker-39579d0e",
+      "name": "Roblox Thumbnail Maker",
+      "slug": "roblox-thumbnail-maker-39579d0e",
+      "url": "https://harpd.com/rank/roblox-thumbnail-maker-39579d0e/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1177,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-09T08:36:08.269Z"
+    },
+    {
+      "id": "tianjige-e0a67608",
+      "name": "TianJiGe",
+      "slug": "tianjige-e0a67608",
+      "url": "https://harpd.com/rank/tianjige-e0a67608/",
+      "category": "agents",
+      "categoryName": "Agents",
+      "rank": 1178,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-09T16:22:28.250Z"
+    },
+    {
+      "id": "hackrouter-0d76397a",
+      "name": "Hackrouter",
+      "slug": "hackrouter-0d76397a",
+      "url": "https://harpd.com/rank/hackrouter-0d76397a/",
+      "category": "developer",
+      "categoryName": "Developer",
+      "rank": 1179,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-09T16:27:37.091Z"
+    },
+    {
+      "id": "screen-size-checker-96c0662a",
+      "name": "Screen Size Checker",
+      "slug": "screen-size-checker-96c0662a",
+      "url": "https://harpd.com/rank/screen-size-checker-96c0662a/",
+      "category": "developer",
+      "categoryName": "Developer",
+      "rank": 1180,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-10T00:04:04.842Z"
     }
   ]
 }
