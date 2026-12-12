@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T02:43:20.447Z",
+  "generatedAt": "2026-12-12T02:34:30.281Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1170,
+  "totalProducts": 1193,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-10T22:49:31.397Z",
+  "lastUpdated": "2026-12-12T01:56:59.402Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
@@ -17,7 +17,7 @@
       "categoryName": "Other",
       "productCount": 233,
       "totalRankPoints": 0,
-      "productShare": 19.9,
+      "productShare": 19.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 183,
+      "productCount": 188,
       "totalRankPoints": 368,
-      "productShare": 15.6,
+      "productShare": 15.8,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -45,9 +45,9 @@
     {
       "category": "developer",
       "categoryName": "Developer",
-      "productCount": 122,
+      "productCount": 128,
       "totalRankPoints": 0,
-      "productShare": 10.4,
+      "productShare": 10.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -62,7 +62,7 @@
       "categoryName": "Agents",
       "productCount": 68,
       "totalRankPoints": 0,
-      "productShare": 5.8,
+      "productShare": 5.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Claude",
@@ -75,7 +75,7 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 57,
+      "productCount": 58,
       "totalRankPoints": 0,
       "productShare": 4.9,
       "pointsShare": 0,
@@ -90,7 +90,7 @@
     {
       "category": "marketing",
       "categoryName": "Marketing",
-      "productCount": 57,
+      "productCount": 58,
       "totalRankPoints": 0,
       "productShare": 4.9,
       "pointsShare": 0,
@@ -107,7 +107,7 @@
       "categoryName": "Audio",
       "productCount": 57,
       "totalRankPoints": 0,
-      "productShare": 4.9,
+      "productShare": 4.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "15Minutes",
@@ -122,7 +122,7 @@
       "categoryName": "SEO",
       "productCount": 48,
       "totalRankPoints": 0,
-      "productShare": 4.1,
+      "productShare": 4,
       "pointsShare": 0,
       "topProduct": {
         "name": "Semrush",
@@ -150,9 +150,9 @@
     {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 38,
+      "productCount": 41,
       "totalRankPoints": 0,
-      "productShare": 3.2,
+      "productShare": 3.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "Degen Idle",
@@ -165,9 +165,9 @@
     {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 36,
+      "productCount": 38,
       "totalRankPoints": 0,
-      "productShare": 3.1,
+      "productShare": 3.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -182,7 +182,7 @@
       "categoryName": "Business",
       "productCount": 34,
       "totalRankPoints": 0,
-      "productShare": 2.9,
+      "productShare": 2.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "Klover",
@@ -210,7 +210,7 @@
     {
       "category": "writing",
       "categoryName": "Writing",
-      "productCount": 24,
+      "productCount": 25,
       "totalRankPoints": 0,
       "productShare": 2.1,
       "pointsShare": 0,
@@ -227,7 +227,7 @@
       "categoryName": "Hiring",
       "productCount": 23,
       "totalRankPoints": 0,
-      "productShare": 2,
+      "productShare": 1.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "LATAMHire",
@@ -240,9 +240,9 @@
     {
       "category": "directories",
       "categoryName": "Directories",
-      "productCount": 19,
+      "productCount": 20,
       "totalRankPoints": 0,
-      "productShare": 1.6,
+      "productShare": 1.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Neeed",
@@ -253,24 +253,9 @@
       "boardUrl": "https://harpd.com/rank/category/directories/"
     },
     {
-      "category": "sales",
-      "categoryName": "Sales",
-      "productCount": 16,
-      "totalRankPoints": 0,
-      "productShare": 1.4,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "AC0.AI",
-        "slug": "ac0-ai",
-        "url": "https://harpd.com/rank/ac0-ai/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/sales/"
-    },
-    {
       "category": "social",
       "categoryName": "Social",
-      "productCount": 16,
+      "productCount": 17,
       "totalRankPoints": 0,
       "productShare": 1.4,
       "pointsShare": 0,
@@ -281,6 +266,36 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/social/"
+    },
+    {
+      "category": "sales",
+      "categoryName": "Sales",
+      "productCount": 16,
+      "totalRankPoints": 0,
+      "productShare": 1.3,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "AC0.AI",
+        "slug": "ac0-ai",
+        "url": "https://harpd.com/rank/ac0-ai/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/sales/"
+    },
+    {
+      "category": "ecommerce",
+      "categoryName": "Ecommerce",
+      "productCount": 13,
+      "totalRankPoints": 0,
+      "productShare": 1.1,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Four",
+        "slug": "four",
+        "url": "https://harpd.com/rank/four/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/ecommerce/"
     },
     {
       "category": "travel",
@@ -296,21 +311,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/travel/"
-    },
-    {
-      "category": "ecommerce",
-      "categoryName": "Ecommerce",
-      "productCount": 12,
-      "totalRankPoints": 0,
-      "productShare": 1,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Four",
-        "slug": "four",
-        "url": "https://harpd.com/rank/four/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/ecommerce/"
     },
     {
       "category": "crypto",
@@ -420,9 +420,9 @@
     {
       "category": "people",
       "categoryName": "People",
-      "productCount": 1,
+      "productCount": 2,
       "totalRankPoints": 0,
-      "productShare": 0.1,
+      "productShare": 0.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Face Rater",
