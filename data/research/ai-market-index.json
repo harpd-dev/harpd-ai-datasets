@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-12T02:34:30.281Z",
+  "generatedAt": "2026-12-13T01:17:08.391Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1193,
+  "totalProducts": 1210,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-12T01:56:59.402Z",
+  "lastUpdated": "2026-12-13T01:00:08.198Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "other",
       "categoryName": "Other",
-      "productCount": 233,
+      "productCount": 235,
       "totalRankPoints": 0,
-      "productShare": 19.5,
+      "productShare": 19.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 188,
+      "productCount": 196,
       "totalRankPoints": 368,
-      "productShare": 15.8,
+      "productShare": 16.2,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -45,7 +45,7 @@
     {
       "category": "developer",
       "categoryName": "Developer",
-      "productCount": 128,
+      "productCount": 129,
       "totalRankPoints": 0,
       "productShare": 10.7,
       "pointsShare": 0,
@@ -62,7 +62,7 @@
       "categoryName": "Agents",
       "productCount": 68,
       "totalRankPoints": 0,
-      "productShare": 5.7,
+      "productShare": 5.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "Claude",
@@ -75,7 +75,7 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 58,
+      "productCount": 59,
       "totalRankPoints": 0,
       "productShare": 4.9,
       "pointsShare": 0,
@@ -92,7 +92,7 @@
       "categoryName": "Marketing",
       "productCount": 58,
       "totalRankPoints": 0,
-      "productShare": 4.9,
+      "productShare": 4.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "EVO Marketing",
@@ -105,7 +105,7 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 57,
+      "productCount": 58,
       "totalRankPoints": 0,
       "productShare": 4.8,
       "pointsShare": 0,
@@ -135,9 +135,9 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 45,
+      "productCount": 47,
       "totalRankPoints": 0,
-      "productShare": 3.8,
+      "productShare": 3.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "NeoCam",
@@ -150,9 +150,9 @@
     {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 41,
+      "productCount": 43,
       "totalRankPoints": 0,
-      "productShare": 3.4,
+      "productShare": 3.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "Degen Idle",
@@ -167,7 +167,7 @@
       "categoryName": "Education",
       "productCount": 38,
       "totalRankPoints": 0,
-      "productShare": 3.2,
+      "productShare": 3.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
