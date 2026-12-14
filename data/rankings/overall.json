@@ -1,20 +1,20 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-13T01:17:08.244Z",
+  "generatedAt": "2026-12-14T01:04:46.405Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1210,
+  "count": 1221,
   "scope": "overall",
   "periods": {
     "monthStart": "2026-12-01T00:00:00.000Z",
     "monthEnd": "2027-01-01T00:00:00.000Z",
-    "weekStart": "2026-12-07T00:00:00.000Z",
-    "weekEnd": "2026-12-14T00:00:00.000Z",
+    "weekStart": "2026-12-14T00:00:00.000Z",
+    "weekEnd": "2026-12-21T00:00:00.000Z",
     "monthKey": "2026-12",
-    "weekKey": "2026-W50"
+    "weekKey": "2026-W51"
   },
-  "lastUpdated": "2026-12-13T01:00:08.198Z",
+  "lastUpdated": "2026-12-13T19:47:07.189Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -14536,6 +14536,138 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-13T01:00:08.198Z"
+    },
+    {
+      "id": "thesitemath-d7475f42",
+      "name": "TheSiteMath",
+      "slug": "thesitemath-d7475f42",
+      "url": "https://harpd.com/rank/thesitemath-d7475f42/",
+      "category": "other",
+      "categoryName": "Other",
+      "rank": 1243,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-13T01:22:01.507Z"
+    },
+    {
+      "id": "dog-age-calculator-d27bc42e",
+      "name": "Dog Age Calculator",
+      "slug": "dog-age-calculator-d27bc42e",
+      "url": "https://harpd.com/rank/dog-age-calculator-d27bc42e/",
+      "category": "other",
+      "categoryName": "Other",
+      "rank": 1244,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T07:21:15.342Z"
+    },
+    {
+      "id": "compound-interest-calculator-bf581d22",
+      "name": "Compound Interest Calculator",
+      "slug": "compound-interest-calculator-bf581d22",
+      "url": "https://harpd.com/rank/compound-interest-calculator-bf581d22/",
+      "category": "productivity",
+      "categoryName": "Productivity",
+      "rank": 1245,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T08:23:11.294Z"
+    },
+    {
+      "id": "flag-maker-48e4aa58",
+      "name": "Flag Maker",
+      "slug": "flag-maker-48e4aa58",
+      "url": "https://harpd.com/rank/flag-maker-48e4aa58/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1246,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T09:23:54.543Z"
+    },
+    {
+      "id": "metamuse-62ac7936",
+      "name": "MetaMuse",
+      "slug": "metamuse-62ac7936",
+      "url": "https://harpd.com/rank/metamuse-62ac7936/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1247,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T12:02:49.531Z"
+    },
+    {
+      "id": "open-your-letter-7d185a97",
+      "name": "Open Your Letter",
+      "slug": "open-your-letter-7d185a97",
+      "url": "https://harpd.com/rank/open-your-letter-7d185a97/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1248,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T12:11:17.358Z"
+    },
+    {
+      "id": "farflung-bb939cfc",
+      "name": "Farflung",
+      "slug": "farflung-bb939cfc",
+      "url": "https://harpd.com/rank/farflung-bb939cfc/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1249,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T15:52:18.645Z"
+    },
+    {
+      "id": "mapworld-4723ebd4",
+      "name": "MapWorld",
+      "slug": "mapworld-4723ebd4",
+      "url": "https://harpd.com/rank/mapworld-4723ebd4/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1250,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T15:54:02.029Z"
+    },
+    {
+      "id": "jinxed-535004a1",
+      "name": "Jinxed",
+      "slug": "jinxed-535004a1",
+      "url": "https://harpd.com/rank/jinxed-535004a1/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1251,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-13T16:00:54.091Z"
+    },
+    {
+      "id": "gridfinitystl-ea07789b",
+      "name": "GridfinitySTL",
+      "slug": "gridfinitystl-ea07789b",
+      "url": "https://harpd.com/rank/gridfinitystl-ea07789b/",
+      "category": "developer",
+      "categoryName": "Developer",
+      "rank": 1252,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-13T19:09:50.984Z"
+    },
+    {
+      "id": "murdoku-fans-91bac5ec",
+      "name": "Murdoku Fans",
+      "slug": "murdoku-fans-91bac5ec",
+      "url": "https://harpd.com/rank/murdoku-fans-91bac5ec/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1253,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-13T19:47:07.189Z"
     }
   ]
 }
