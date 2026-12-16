@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T04:23:42.258Z",
+  "generatedAt": "2026-12-16T19:30:05.767Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1293,
+  "totalProducts": 1306,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-16T03:32:15.267Z",
+  "lastUpdated": "2026-12-16T19:10:04.420Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "other",
       "categoryName": "Other",
-      "productCount": 237,
+      "productCount": 238,
       "totalRankPoints": 0,
-      "productShare": 18.3,
+      "productShare": 18.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -30,9 +30,9 @@
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 220,
+      "productCount": 225,
       "totalRankPoints": 368,
-      "productShare": 17,
+      "productShare": 17.2,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 133,
       "totalRankPoints": 0,
-      "productShare": 10.3,
+      "productShare": 10.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -62,7 +62,7 @@
       "categoryName": "Agents",
       "productCount": 68,
       "totalRankPoints": 0,
-      "productShare": 5.3,
+      "productShare": 5.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Claude",
@@ -75,9 +75,9 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 66,
+      "productCount": 68,
       "totalRankPoints": 0,
-      "productShare": 5.1,
+      "productShare": 5.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "15Minutes",
@@ -90,9 +90,9 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 65,
+      "productCount": 67,
       "totalRankPoints": 0,
-      "productShare": 5,
+      "productShare": 5.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "Notion",
@@ -103,26 +103,11 @@
       "boardUrl": "https://harpd.com/rank/category/productivity/"
     },
     {
-      "category": "marketing",
-      "categoryName": "Marketing",
-      "productCount": 59,
-      "totalRankPoints": 0,
-      "productShare": 4.6,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "EVO Marketing",
-        "slug": "evo-marketing",
-        "url": "https://harpd.com/rank/evo-marketing/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/marketing/"
-    },
-    {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 59,
+      "productCount": 61,
       "totalRankPoints": 0,
-      "productShare": 4.6,
+      "productShare": 4.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "NeoCam",
@@ -133,9 +118,24 @@
       "boardUrl": "https://harpd.com/rank/category/design/"
     },
     {
+      "category": "marketing",
+      "categoryName": "Marketing",
+      "productCount": 59,
+      "totalRankPoints": 0,
+      "productShare": 4.5,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "EVO Marketing",
+        "slug": "evo-marketing",
+        "url": "https://harpd.com/rank/evo-marketing/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/marketing/"
+    },
+    {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 54,
+      "productCount": 55,
       "totalRankPoints": 0,
       "productShare": 4.2,
       "pointsShare": 0,
@@ -182,7 +182,7 @@
       "categoryName": "Business",
       "productCount": 37,
       "totalRankPoints": 0,
-      "productShare": 2.9,
+      "productShare": 2.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "Klover",

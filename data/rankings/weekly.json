@@ -10,8 +10,8 @@
     "periodKey": "2026-W51",
     "periodStart": "2026-12-14T00:00:00.000Z",
     "periodEnd": "2026-12-21T00:00:00.000Z",
-    "generatedAt": "2026-12-16T04:23:42.000Z",
-    "recordCount": 1293,
+    "generatedAt": "2026-12-16T19:30:05.197Z",
+    "recordCount": 1306,
     "note": "Live Harpd Rank board scoped to the current period window. Historical archives: https://harpd.com/rank/history/"
   },
   "products": [
@@ -15530,6 +15530,162 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-16T03:32:15.267Z"
+    },
+    {
+      "id": "pictola-a3b7ce53",
+      "name": "Pictola",
+      "slug": "pictola-a3b7ce53",
+      "url": "https://harpd.com/rank/pictola-a3b7ce53/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1326,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T05:13:54.680Z"
+    },
+    {
+      "id": "happy-wan-3b6f015f",
+      "name": "Happy Wan",
+      "slug": "happy-wan-3b6f015f",
+      "url": "https://harpd.com/rank/happy-wan-3b6f015f/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1327,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T08:51:37.722Z"
+    },
+    {
+      "id": "kerox-a70b4ccc",
+      "name": "Kerox",
+      "slug": "kerox-a70b4ccc",
+      "url": "https://harpd.com/rank/kerox-a70b4ccc/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1328,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T12:29:22.240Z"
+    },
+    {
+      "id": "sipplay-5f8c61cc",
+      "name": "Sipplay",
+      "slug": "sipplay-5f8c61cc",
+      "url": "https://harpd.com/rank/sipplay-5f8c61cc/",
+      "category": "games",
+      "categoryName": "Games",
+      "rank": 1329,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-16T13:10:58.594Z"
+    },
+    {
+      "id": "couple-video-ee5c0e20",
+      "name": "couple.video",
+      "slug": "couple-video-ee5c0e20",
+      "url": "https://harpd.com/rank/couple-video-ee5c0e20/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1330,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-16T15:34:01.926Z"
+    },
+    {
+      "id": "chord-identifier-ai-f8541587",
+      "name": "Chord Identifier AI",
+      "slug": "chord-identifier-ai-f8541587",
+      "url": "https://harpd.com/rank/chord-identifier-ai-f8541587/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1331,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-16T15:34:58.642Z"
+    },
+    {
+      "id": "tryburningbridges-93ed8b7a",
+      "name": "TryBurningBridges",
+      "slug": "tryburningbridges-93ed8b7a",
+      "url": "https://harpd.com/rank/tryburningbridges-93ed8b7a/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1332,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-16T15:55:17.159Z"
+    },
+    {
+      "id": "mingpantong-320fd1cf",
+      "name": "MingPanTong",
+      "slug": "mingpantong-320fd1cf",
+      "url": "https://harpd.com/rank/mingpantong-320fd1cf/",
+      "category": "other",
+      "categoryName": "Other",
+      "rank": 1333,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T17:02:17.976Z"
+    },
+    {
+      "id": "yihuangli-5bf90087",
+      "name": "YiHuangLi",
+      "slug": "yihuangli-5bf90087",
+      "url": "https://harpd.com/rank/yihuangli-5bf90087/",
+      "category": "productivity",
+      "categoryName": "Productivity",
+      "rank": 1334,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T17:02:55.781Z"
+    },
+    {
+      "id": "latex-table-generator-2aba46b2",
+      "name": "LaTeX Table Generator",
+      "slug": "latex-table-generator-2aba46b2",
+      "url": "https://harpd.com/rank/latex-table-generator-2aba46b2/",
+      "category": "productivity",
+      "categoryName": "Productivity",
+      "rank": 1335,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T18:53:14.770Z"
+    },
+    {
+      "id": "vidbg-remover-56d7fb93",
+      "name": "VidBG Remover",
+      "slug": "vidbg-remover-56d7fb93",
+      "url": "https://harpd.com/rank/vidbg-remover-56d7fb93/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1336,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-16T19:01:26.117Z"
+    },
+    {
+      "id": "cantoro-fae6745e",
+      "name": "Cantoro",
+      "slug": "cantoro-fae6745e",
+      "url": "https://harpd.com/rank/cantoro-fae6745e/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1337,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-16T19:06:25.264Z"
+    },
+    {
+      "id": "labfig-9c108edf",
+      "name": "LabFig",
+      "slug": "labfig-9c108edf",
+      "url": "https://harpd.com/rank/labfig-9c108edf/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1338,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-16T19:10:04.420Z"
     }
   ]
 }
