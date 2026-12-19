@@ -1,66 +1,66 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T15:49:41.365Z",
+  "generatedAt": "2026-12-19T15:02:33.830Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "categoryBoards": 28,
   "categoriesWithProducts": 28,
-  "totalProducts": 1379,
-  "lastUpdated": "2026-12-18T14:23:58.776Z",
+  "totalProducts": 1400,
+  "lastUpdated": "2026-12-19T14:40:44.450Z",
   "categories": [
     {
       "slug": "seo",
       "name": "SEO",
       "description": "Discover products for search visibility, technical SEO, content optimization and answer-engine discovery.",
       "url": "https://harpd.com/rank/category/seo/",
-      "productCount": 48,
+      "productCount": 50,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-11-23T11:45:19.639Z"
+      "updatedAt": "2026-12-19T10:16:39.365Z"
     },
     {
       "slug": "agents",
       "name": "Agents",
       "description": "Explore agent platforms, autonomous workflows, orchestration tools and practical AI agent products.",
       "url": "https://harpd.com/rank/category/agents/",
-      "productCount": 70,
+      "productCount": 71,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-18T10:40:18.756Z"
+      "updatedAt": "2026-12-19T03:34:29.683Z"
     },
     {
       "slug": "ai-media",
       "name": "AI Media",
       "description": "Discover tools for AI images, audio, video and creative media production.",
       "url": "https://harpd.com/rank/category/ai-media/",
-      "productCount": 249,
+      "productCount": 254,
       "rankedProductCount": 1,
       "totalRankPoints": 368,
       "state": "ACTIVE",
       "topRankOpen": false,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-18T14:23:58.776Z"
+      "updatedAt": "2026-12-19T14:40:44.450Z"
     },
     {
       "slug": "marketing",
       "name": "Marketing",
       "description": "Explore products for campaigns, growth, analytics, attribution and customer communication.",
       "url": "https://harpd.com/rank/category/marketing/",
-      "productCount": 59,
+      "productCount": 62,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-15T11:11:30.828Z"
+      "updatedAt": "2026-12-19T07:23:36.480Z"
     },
     {
       "slug": "developer",
@@ -171,26 +171,26 @@
       "name": "Games",
       "description": "Explore games, interactive experiences and tools for making or playing them.",
       "url": "https://harpd.com/rank/category/games/",
-      "productCount": 65,
+      "productCount": 67,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-18T13:03:59.203Z"
+      "updatedAt": "2026-12-19T03:21:23.550Z"
     },
     {
       "slug": "education",
       "name": "Education",
       "description": "Discover learning platforms, courses, tutors and study tools for students and educators.",
       "url": "https://harpd.com/rank/category/education/",
-      "productCount": 46,
+      "productCount": 48,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-18T11:36:31.272Z"
+      "updatedAt": "2026-12-19T05:00:02.197Z"
     },
     {
       "slug": "health",
@@ -223,13 +223,13 @@
       "name": "Directories",
       "description": "Explore directories, catalogues and curated lists that organize products or information.",
       "url": "https://harpd.com/rank/category/directories/",
-      "productCount": 21,
+      "productCount": 23,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-17T14:53:46.815Z"
+      "updatedAt": "2026-12-19T06:40:54.955Z"
     },
     {
       "slug": "hiring",
@@ -249,13 +249,13 @@
       "name": "Audio",
       "description": "Explore music, podcasting, voice and sound production tools.",
       "url": "https://harpd.com/rank/category/audio/",
-      "productCount": 76,
+      "productCount": 77,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-18T08:40:53.751Z"
+      "updatedAt": "2026-12-19T14:25:43.824Z"
     },
     {
       "slug": "crypto",
@@ -288,13 +288,13 @@
       "name": "Security",
       "description": "Discover vulnerability scanning, monitoring, identity and privacy-protection products.",
       "url": "https://harpd.com/rank/category/security/",
-      "productCount": 8,
+      "productCount": 10,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-11-10T23:34:28.938Z"
+      "updatedAt": "2026-12-19T04:44:10.519Z"
     },
     {
       "slug": "travel",
@@ -366,13 +366,13 @@
       "name": "Other",
       "description": "Explore the products that do not yet fit a defined Harpd category.",
       "url": "https://harpd.com/rank/category/other/",
-      "productCount": 240,
+      "productCount": 241,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-09T07:06:40.831Z",
-      "updatedAt": "2026-12-17T14:14:03.988Z"
+      "updatedAt": "2026-12-19T01:48:18.958Z"
     }
   ]
 }
