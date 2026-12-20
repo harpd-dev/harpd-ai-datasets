@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T15:02:33.886Z",
+  "generatedAt": "2026-12-20T15:17:43.321Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1400,
+  "totalProducts": 1443,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-19T14:40:44.450Z",
+  "lastUpdated": "2026-12-20T14:08:11.226Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 254,
+      "productCount": 273,
       "totalRankPoints": 368,
-      "productShare": 18.1,
+      "productShare": 18.9,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -30,9 +30,9 @@
     {
       "category": "other",
       "categoryName": "Other",
-      "productCount": 241,
+      "productCount": 242,
       "totalRankPoints": 0,
-      "productShare": 17.2,
+      "productShare": 16.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -45,9 +45,9 @@
     {
       "category": "developer",
       "categoryName": "Developer",
-      "productCount": 135,
+      "productCount": 136,
       "totalRankPoints": 0,
-      "productShare": 9.6,
+      "productShare": 9.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -60,9 +60,9 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 77,
+      "productCount": 82,
       "totalRankPoints": 0,
-      "productShare": 5.5,
+      "productShare": 5.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "15Minutes",
@@ -75,9 +75,9 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 72,
+      "productCount": 75,
       "totalRankPoints": 0,
-      "productShare": 5.1,
+      "productShare": 5.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Notion",
@@ -92,7 +92,7 @@
       "categoryName": "Agents",
       "productCount": 71,
       "totalRankPoints": 0,
-      "productShare": 5.1,
+      "productShare": 4.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "Claude",
@@ -103,26 +103,11 @@
       "boardUrl": "https://harpd.com/rank/category/agents/"
     },
     {
-      "category": "games",
-      "categoryName": "Games",
-      "productCount": 67,
-      "totalRankPoints": 0,
-      "productShare": 4.8,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Degen Idle",
-        "slug": "degen-idle",
-        "url": "https://harpd.com/rank/degen-idle/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/games/"
-    },
-    {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 64,
+      "productCount": 71,
       "totalRankPoints": 0,
-      "productShare": 4.6,
+      "productShare": 4.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "NeoCam",
@@ -133,11 +118,26 @@
       "boardUrl": "https://harpd.com/rank/category/design/"
     },
     {
+      "category": "games",
+      "categoryName": "Games",
+      "productCount": 68,
+      "totalRankPoints": 0,
+      "productShare": 4.7,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Degen Idle",
+        "slug": "degen-idle",
+        "url": "https://harpd.com/rank/degen-idle/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/games/"
+    },
+    {
       "category": "marketing",
       "categoryName": "Marketing",
       "productCount": 62,
       "totalRankPoints": 0,
-      "productShare": 4.4,
+      "productShare": 4.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "EVO Marketing",
@@ -152,7 +152,7 @@
       "categoryName": "SEO",
       "productCount": 50,
       "totalRankPoints": 0,
-      "productShare": 3.6,
+      "productShare": 3.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "Semrush",
@@ -165,9 +165,9 @@
     {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 48,
+      "productCount": 50,
       "totalRankPoints": 0,
-      "productShare": 3.4,
+      "productShare": 3.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -195,7 +195,7 @@
     {
       "category": "health",
       "categoryName": "Health",
-      "productCount": 27,
+      "productCount": 28,
       "totalRankPoints": 0,
       "productShare": 1.9,
       "pointsShare": 0,
@@ -210,7 +210,7 @@
     {
       "category": "writing",
       "categoryName": "Writing",
-      "productCount": 27,
+      "productCount": 28,
       "totalRankPoints": 0,
       "productShare": 1.9,
       "pointsShare": 0,
@@ -225,7 +225,7 @@
     {
       "category": "social",
       "categoryName": "Social",
-      "productCount": 26,
+      "productCount": 27,
       "totalRankPoints": 0,
       "productShare": 1.9,
       "pointsShare": 0,
@@ -270,9 +270,9 @@
     {
       "category": "sales",
       "categoryName": "Sales",
-      "productCount": 16,
+      "productCount": 17,
       "totalRankPoints": 0,
-      "productShare": 1.1,
+      "productShare": 1.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "AC0.AI",
@@ -377,7 +377,7 @@
       "categoryName": "Domains",
       "productCount": 5,
       "totalRankPoints": 0,
-      "productShare": 0.4,
+      "productShare": 0.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "NextBrand",
@@ -392,7 +392,7 @@
       "categoryName": "Real Estate",
       "productCount": 5,
       "totalRankPoints": 0,
-      "productShare": 0.4,
+      "productShare": 0.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Homies",
@@ -407,7 +407,7 @@
       "categoryName": "People",
       "productCount": 5,
       "totalRankPoints": 0,
-      "productShare": 0.4,
+      "productShare": 0.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Face Rater",
