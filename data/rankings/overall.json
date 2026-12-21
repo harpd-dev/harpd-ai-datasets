@@ -1,20 +1,20 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-20T15:17:43.143Z",
+  "generatedAt": "2026-12-21T19:10:29.798Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 1443,
+  "count": 1455,
   "scope": "overall",
   "periods": {
     "monthStart": "2026-12-01T00:00:00.000Z",
     "monthEnd": "2027-01-01T00:00:00.000Z",
-    "weekStart": "2026-12-14T00:00:00.000Z",
-    "weekEnd": "2026-12-21T00:00:00.000Z",
+    "weekStart": "2026-12-21T00:00:00.000Z",
+    "weekEnd": "2026-12-28T00:00:00.000Z",
     "monthKey": "2026-12",
-    "weekKey": "2026-W51"
+    "weekKey": ""
   },
-  "lastUpdated": "2026-12-20T14:08:11.226Z",
+  "lastUpdated": "2026-12-21T07:36:03.743Z",
   "rankPointsMeaning": "Promotional placement purchased with Harpd Credits. Not a product quality score, editorial recommendation, rating or review.",
   "products": [
     {
@@ -17332,6 +17332,150 @@
       "rankPoints": 0,
       "verified": false,
       "updatedAt": "2026-12-20T14:08:11.226Z"
+    },
+    {
+      "id": "invoice-generator-77fbff9b",
+      "name": "Invoice Generator",
+      "slug": "invoice-generator-77fbff9b",
+      "url": "https://harpd.com/rank/invoice-generator-77fbff9b/",
+      "category": "business",
+      "categoryName": "Business",
+      "rank": 1476,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-20T17:27:51.515Z"
+    },
+    {
+      "id": "ai-music-generator-438e7def",
+      "name": "AI Music Generator",
+      "slug": "ai-music-generator-438e7def",
+      "url": "https://harpd.com/rank/ai-music-generator-438e7def/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1477,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-20T17:31:06.807Z"
+    },
+    {
+      "id": "face-rating-test-c9dadfd7",
+      "name": "Face Rating Test",
+      "slug": "face-rating-test-c9dadfd7",
+      "url": "https://harpd.com/rank/face-rating-test-c9dadfd7/",
+      "category": "people",
+      "categoryName": "People",
+      "rank": 1478,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-20T19:55:59.094Z"
+    },
+    {
+      "id": "photo-pattern-maker-dc59d989",
+      "name": "Photo Pattern Maker",
+      "slug": "photo-pattern-maker-dc59d989",
+      "url": "https://harpd.com/rank/photo-pattern-maker-dc59d989/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1479,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-20T19:59:59.522Z"
+    },
+    {
+      "id": "normal-map-generator-97155f44",
+      "name": "Normal Map Generator",
+      "slug": "normal-map-generator-97155f44",
+      "url": "https://harpd.com/rank/normal-map-generator-97155f44/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1480,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-20T20:30:51.273Z"
+    },
+    {
+      "id": "image-size-finder-a158bdf8",
+      "name": "Image Size Finder",
+      "slug": "image-size-finder-a158bdf8",
+      "url": "https://harpd.com/rank/image-size-finder-a158bdf8/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1481,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-20T22:52:28.717Z"
+    },
+    {
+      "id": "kisslater-d07bd726",
+      "name": "KissLater",
+      "slug": "kisslater-d07bd726",
+      "url": "https://harpd.com/rank/kisslater-d07bd726/",
+      "category": "other",
+      "categoryName": "Other",
+      "rank": 1482,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-21T00:22:23.036Z"
+    },
+    {
+      "id": "nocnyczat-pl-db9dfd89",
+      "name": "nocnyczat.pl",
+      "slug": "nocnyczat-pl-db9dfd89",
+      "url": "https://harpd.com/rank/nocnyczat-pl-db9dfd89/",
+      "category": "other",
+      "categoryName": "Other",
+      "rank": 1483,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-21T00:25:07.838Z"
+    },
+    {
+      "id": "4strangers-2d186fad",
+      "name": "4strangers",
+      "slug": "4strangers-2d186fad",
+      "url": "https://harpd.com/rank/4strangers-2d186fad/",
+      "category": "social",
+      "categoryName": "Social",
+      "rank": 1484,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-21T00:51:32.999Z"
+    },
+    {
+      "id": "muse-video-3f3a327b",
+      "name": "Muse Video",
+      "slug": "muse-video-3f3a327b",
+      "url": "https://harpd.com/rank/muse-video-3f3a327b/",
+      "category": "ai-media",
+      "categoryName": "AI Media",
+      "rank": 1485,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-21T01:46:34.303Z"
+    },
+    {
+      "id": "free-songs-maker-19fa162d",
+      "name": "Free Songs Maker",
+      "slug": "free-songs-maker-19fa162d",
+      "url": "https://harpd.com/rank/free-songs-maker-19fa162d/",
+      "category": "audio",
+      "categoryName": "Audio",
+      "rank": 1486,
+      "rankPoints": 0,
+      "verified": true,
+      "updatedAt": "2026-12-21T04:53:42.100Z"
+    },
+    {
+      "id": "grid-maker-ffeff91c",
+      "name": "Grid Maker",
+      "slug": "grid-maker-ffeff91c",
+      "url": "https://harpd.com/rank/grid-maker-ffeff91c/",
+      "category": "design",
+      "categoryName": "Design",
+      "rank": 1487,
+      "rankPoints": 0,
+      "verified": false,
+      "updatedAt": "2026-12-21T07:36:03.743Z"
     }
   ]
 }

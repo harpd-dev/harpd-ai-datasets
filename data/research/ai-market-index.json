@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-20T15:17:43.321Z",
+  "generatedAt": "2026-12-21T19:10:30.274Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1443,
+  "totalProducts": 1455,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-20T14:08:11.226Z",
+  "lastUpdated": "2026-12-21T07:36:03.743Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 273,
+      "productCount": 274,
       "totalRankPoints": 368,
-      "productShare": 18.9,
+      "productShare": 18.8,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -30,7 +30,7 @@
     {
       "category": "other",
       "categoryName": "Other",
-      "productCount": 242,
+      "productCount": 244,
       "totalRankPoints": 0,
       "productShare": 16.8,
       "pointsShare": 0,
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 136,
       "totalRankPoints": 0,
-      "productShare": 9.4,
+      "productShare": 9.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -60,9 +60,9 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 82,
+      "productCount": 84,
       "totalRankPoints": 0,
-      "productShare": 5.7,
+      "productShare": 5.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "15Minutes",
@@ -88,6 +88,21 @@
       "boardUrl": "https://harpd.com/rank/category/productivity/"
     },
     {
+      "category": "design",
+      "categoryName": "Design",
+      "productCount": 75,
+      "totalRankPoints": 0,
+      "productShare": 5.2,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "NeoCam",
+        "slug": "neocam",
+        "url": "https://harpd.com/rank/neocam/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/design/"
+    },
+    {
       "category": "agents",
       "categoryName": "Agents",
       "productCount": 71,
@@ -101,21 +116,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/agents/"
-    },
-    {
-      "category": "design",
-      "categoryName": "Design",
-      "productCount": 71,
-      "totalRankPoints": 0,
-      "productShare": 4.9,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "NeoCam",
-        "slug": "neocam",
-        "url": "https://harpd.com/rank/neocam/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/design/"
     },
     {
       "category": "games",
@@ -152,7 +152,7 @@
       "categoryName": "SEO",
       "productCount": 50,
       "totalRankPoints": 0,
-      "productShare": 3.5,
+      "productShare": 3.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "Semrush",
@@ -167,7 +167,7 @@
       "categoryName": "Education",
       "productCount": 50,
       "totalRankPoints": 0,
-      "productShare": 3.5,
+      "productShare": 3.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -180,7 +180,7 @@
     {
       "category": "business",
       "categoryName": "Business",
-      "productCount": 37,
+      "productCount": 38,
       "totalRankPoints": 0,
       "productShare": 2.6,
       "pointsShare": 0,
@@ -225,7 +225,7 @@
     {
       "category": "social",
       "categoryName": "Social",
-      "productCount": 27,
+      "productCount": 28,
       "totalRankPoints": 0,
       "productShare": 1.9,
       "pointsShare": 0,
@@ -242,7 +242,7 @@
       "categoryName": "Hiring",
       "productCount": 24,
       "totalRankPoints": 0,
-      "productShare": 1.7,
+      "productShare": 1.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "LATAMHire",
@@ -332,7 +332,7 @@
       "categoryName": "Crypto",
       "productCount": 8,
       "totalRankPoints": 0,
-      "productShare": 0.6,
+      "productShare": 0.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "Orynth",
@@ -347,7 +347,7 @@
       "categoryName": "Leaderboards",
       "productCount": 8,
       "totalRankPoints": 0,
-      "productShare": 0.6,
+      "productShare": 0.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "Winning",
@@ -371,6 +371,21 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/news/"
+    },
+    {
+      "category": "people",
+      "categoryName": "People",
+      "productCount": 6,
+      "totalRankPoints": 0,
+      "productShare": 0.4,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Face Rater",
+        "slug": "face-rater-97cf4d6a",
+        "url": "https://harpd.com/rank/face-rater-97cf4d6a/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/people/"
     },
     {
       "category": "domains",
@@ -401,21 +416,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/real-estate/"
-    },
-    {
-      "category": "people",
-      "categoryName": "People",
-      "productCount": 5,
-      "totalRankPoints": 0,
-      "productShare": 0.3,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Face Rater",
-        "slug": "face-rater-97cf4d6a",
-        "url": "https://harpd.com/rank/face-rater-97cf4d6a/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/people/"
     },
     {
       "category": "agencies",
