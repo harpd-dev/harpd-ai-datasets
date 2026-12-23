@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T16:56:25.474Z",
+  "generatedAt": "2026-12-23T16:42:50.763Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1477,
+  "totalProducts": 1504,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-22T16:09:22.447Z",
+  "lastUpdated": "2026-12-23T13:29:37.374Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 279,
+      "productCount": 292,
       "totalRankPoints": 368,
-      "productShare": 18.9,
+      "productShare": 19.4,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -32,7 +32,7 @@
       "categoryName": "Other",
       "productCount": 245,
       "totalRankPoints": 0,
-      "productShare": 16.6,
+      "productShare": 16.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 137,
       "totalRankPoints": 0,
-      "productShare": 9.3,
+      "productShare": 9.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -62,7 +62,7 @@
       "categoryName": "Audio",
       "productCount": 85,
       "totalRankPoints": 0,
-      "productShare": 5.8,
+      "productShare": 5.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "15Minutes",
@@ -75,9 +75,9 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 78,
+      "productCount": 81,
       "totalRankPoints": 0,
-      "productShare": 5.3,
+      "productShare": 5.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "NeoCam",
@@ -90,9 +90,9 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 76,
+      "productCount": 79,
       "totalRankPoints": 0,
-      "productShare": 5.1,
+      "productShare": 5.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Notion",
@@ -103,26 +103,11 @@
       "boardUrl": "https://harpd.com/rank/category/productivity/"
     },
     {
-      "category": "agents",
-      "categoryName": "Agents",
-      "productCount": 71,
-      "totalRankPoints": 0,
-      "productShare": 4.8,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Claude",
-        "slug": "claude",
-        "url": "https://harpd.com/rank/claude/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/agents/"
-    },
-    {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 70,
+      "productCount": 72,
       "totalRankPoints": 0,
-      "productShare": 4.7,
+      "productShare": 4.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "Degen Idle",
@@ -133,11 +118,26 @@
       "boardUrl": "https://harpd.com/rank/category/games/"
     },
     {
+      "category": "agents",
+      "categoryName": "Agents",
+      "productCount": 71,
+      "totalRankPoints": 0,
+      "productShare": 4.7,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Claude",
+        "slug": "claude",
+        "url": "https://harpd.com/rank/claude/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/agents/"
+    },
+    {
       "category": "marketing",
       "categoryName": "Marketing",
       "productCount": 62,
       "totalRankPoints": 0,
-      "productShare": 4.2,
+      "productShare": 4.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "EVO Marketing",
@@ -148,26 +148,11 @@
       "boardUrl": "https://harpd.com/rank/category/marketing/"
     },
     {
-      "category": "seo",
-      "categoryName": "SEO",
-      "productCount": 51,
-      "totalRankPoints": 0,
-      "productShare": 3.5,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Semrush",
-        "slug": "semrush",
-        "url": "https://harpd.com/rank/semrush/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/seo/"
-    },
-    {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 50,
+      "productCount": 54,
       "totalRankPoints": 0,
-      "productShare": 3.4,
+      "productShare": 3.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -176,6 +161,21 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/education/"
+    },
+    {
+      "category": "seo",
+      "categoryName": "SEO",
+      "productCount": 51,
+      "totalRankPoints": 0,
+      "productShare": 3.4,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Semrush",
+        "slug": "semrush",
+        "url": "https://harpd.com/rank/semrush/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/seo/"
     },
     {
       "category": "business",
@@ -195,9 +195,9 @@
     {
       "category": "health",
       "categoryName": "Health",
-      "productCount": 29,
+      "productCount": 31,
       "totalRankPoints": 0,
-      "productShare": 2,
+      "productShare": 2.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "Fuel Log",
@@ -212,7 +212,7 @@
       "categoryName": "Social",
       "productCount": 29,
       "totalRankPoints": 0,
-      "productShare": 2,
+      "productShare": 1.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "AdaptlyPost",
@@ -272,7 +272,7 @@
       "categoryName": "Sales",
       "productCount": 17,
       "totalRankPoints": 0,
-      "productShare": 1.2,
+      "productShare": 1.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "AC0.AI",
