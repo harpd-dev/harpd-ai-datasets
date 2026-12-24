@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T16:42:50.763Z",
+  "generatedAt": "2026-12-24T16:36:39.762Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1504,
+  "totalProducts": 1518,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-23T13:29:37.374Z",
+  "lastUpdated": "2026-12-24T15:14:55.348Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 292,
+      "productCount": 297,
       "totalRankPoints": 368,
-      "productShare": 19.4,
+      "productShare": 19.6,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -32,7 +32,7 @@
       "categoryName": "Other",
       "productCount": 245,
       "totalRankPoints": 0,
-      "productShare": 16.3,
+      "productShare": 16.1,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 137,
       "totalRankPoints": 0,
-      "productShare": 9.1,
+      "productShare": 9,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -60,7 +60,7 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 85,
+      "productCount": 86,
       "totalRankPoints": 0,
       "productShare": 5.7,
       "pointsShare": 0,
@@ -75,7 +75,7 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 81,
+      "productCount": 82,
       "totalRankPoints": 0,
       "productShare": 5.4,
       "pointsShare": 0,
@@ -90,7 +90,7 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 79,
+      "productCount": 80,
       "totalRankPoints": 0,
       "productShare": 5.3,
       "pointsShare": 0,
@@ -105,7 +105,7 @@
     {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 72,
+      "productCount": 73,
       "totalRankPoints": 0,
       "productShare": 4.8,
       "pointsShare": 0,
@@ -120,7 +120,7 @@
     {
       "category": "agents",
       "categoryName": "Agents",
-      "productCount": 71,
+      "productCount": 72,
       "totalRankPoints": 0,
       "productShare": 4.7,
       "pointsShare": 0,
@@ -150,9 +150,9 @@
     {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 54,
+      "productCount": 56,
       "totalRankPoints": 0,
-      "productShare": 3.6,
+      "productShare": 3.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -182,7 +182,7 @@
       "categoryName": "Business",
       "productCount": 40,
       "totalRankPoints": 0,
-      "productShare": 2.7,
+      "productShare": 2.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "Klover",
@@ -195,7 +195,7 @@
     {
       "category": "health",
       "categoryName": "Health",
-      "productCount": 31,
+      "productCount": 32,
       "totalRankPoints": 0,
       "productShare": 2.1,
       "pointsShare": 0,
@@ -227,7 +227,7 @@
       "categoryName": "Writing",
       "productCount": 28,
       "totalRankPoints": 0,
-      "productShare": 1.9,
+      "productShare": 1.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "1Transcribe",
@@ -236,6 +236,21 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/writing/"
+    },
+    {
+      "category": "directories",
+      "categoryName": "Directories",
+      "productCount": 25,
+      "totalRankPoints": 0,
+      "productShare": 1.6,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Neeed",
+        "slug": "neeed",
+        "url": "https://harpd.com/rank/neeed/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/directories/"
     },
     {
       "category": "hiring",
@@ -251,21 +266,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/hiring/"
-    },
-    {
-      "category": "directories",
-      "categoryName": "Directories",
-      "productCount": 24,
-      "totalRankPoints": 0,
-      "productShare": 1.6,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Neeed",
-        "slug": "neeed",
-        "url": "https://harpd.com/rank/neeed/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/directories/"
     },
     {
       "category": "sales",
