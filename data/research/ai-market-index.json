@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T16:40:01.506Z",
+  "generatedAt": "2026-12-26T15:44:48.187Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1534,
+  "totalProducts": 1550,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-25T10:57:36.885Z",
+  "lastUpdated": "2026-12-26T13:08:59.221Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 298,
+      "productCount": 304,
       "totalRankPoints": 368,
-      "productShare": 19.4,
+      "productShare": 19.6,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -32,7 +32,7 @@
       "categoryName": "Other",
       "productCount": 246,
       "totalRankPoints": 0,
-      "productShare": 16,
+      "productShare": 15.9,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -45,7 +45,7 @@
     {
       "category": "developer",
       "categoryName": "Developer",
-      "productCount": 138,
+      "productCount": 139,
       "totalRankPoints": 0,
       "productShare": 9,
       "pointsShare": 0,
@@ -60,7 +60,7 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 87,
+      "productCount": 88,
       "totalRankPoints": 0,
       "productShare": 5.7,
       "pointsShare": 0,
@@ -75,9 +75,9 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 82,
+      "productCount": 84,
       "totalRankPoints": 0,
-      "productShare": 5.3,
+      "productShare": 5.4,
       "pointsShare": 0,
       "topProduct": {
         "name": "NeoCam",
@@ -90,7 +90,7 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 80,
+      "productCount": 81,
       "totalRankPoints": 0,
       "productShare": 5.2,
       "pointsShare": 0,
@@ -105,7 +105,7 @@
     {
       "category": "agents",
       "categoryName": "Agents",
-      "productCount": 74,
+      "productCount": 75,
       "totalRankPoints": 0,
       "productShare": 4.8,
       "pointsShare": 0,
@@ -152,7 +152,7 @@
       "categoryName": "Education",
       "productCount": 56,
       "totalRankPoints": 0,
-      "productShare": 3.7,
+      "productShare": 3.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -167,7 +167,7 @@
       "categoryName": "SEO",
       "productCount": 55,
       "totalRankPoints": 0,
-      "productShare": 3.6,
+      "productShare": 3.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "Semrush",
@@ -180,7 +180,7 @@
     {
       "category": "business",
       "categoryName": "Business",
-      "productCount": 41,
+      "productCount": 42,
       "totalRankPoints": 0,
       "productShare": 2.7,
       "pointsShare": 0,
@@ -208,24 +208,9 @@
       "boardUrl": "https://harpd.com/rank/category/health/"
     },
     {
-      "category": "social",
-      "categoryName": "Social",
-      "productCount": 30,
-      "totalRankPoints": 0,
-      "productShare": 2,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "AdaptlyPost",
-        "slug": "adaptlypost",
-        "url": "https://harpd.com/rank/adaptlypost/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/social/"
-    },
-    {
       "category": "writing",
       "categoryName": "Writing",
-      "productCount": 29,
+      "productCount": 30,
       "totalRankPoints": 0,
       "productShare": 1.9,
       "pointsShare": 0,
@@ -238,11 +223,26 @@
       "boardUrl": "https://harpd.com/rank/category/writing/"
     },
     {
+      "category": "social",
+      "categoryName": "Social",
+      "productCount": 30,
+      "totalRankPoints": 0,
+      "productShare": 1.9,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "AdaptlyPost",
+        "slug": "adaptlypost",
+        "url": "https://harpd.com/rank/adaptlypost/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/social/"
+    },
+    {
       "category": "directories",
       "categoryName": "Directories",
-      "productCount": 25,
+      "productCount": 26,
       "totalRankPoints": 0,
-      "productShare": 1.6,
+      "productShare": 1.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Neeed",
@@ -257,7 +257,7 @@
       "categoryName": "Hiring",
       "productCount": 24,
       "totalRankPoints": 0,
-      "productShare": 1.6,
+      "productShare": 1.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "LATAMHire",
@@ -317,7 +317,7 @@
       "categoryName": "Security",
       "productCount": 10,
       "totalRankPoints": 0,
-      "productShare": 0.7,
+      "productShare": 0.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "Comp AI",
@@ -373,6 +373,21 @@
       "boardUrl": "https://harpd.com/rank/category/news/"
     },
     {
+      "category": "real-estate",
+      "categoryName": "Real Estate",
+      "productCount": 6,
+      "totalRankPoints": 0,
+      "productShare": 0.4,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Homies",
+        "slug": "homies",
+        "url": "https://harpd.com/rank/homies/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/real-estate/"
+    },
+    {
       "category": "people",
       "categoryName": "People",
       "productCount": 6,
@@ -416,21 +431,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/domains/"
-    },
-    {
-      "category": "real-estate",
-      "categoryName": "Real Estate",
-      "productCount": 5,
-      "totalRankPoints": 0,
-      "productShare": 0.3,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Homies",
-        "slug": "homies",
-        "url": "https://harpd.com/rank/homies/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/real-estate/"
     }
   ]
 }
