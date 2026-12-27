@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-26T15:44:48.111Z",
+  "generatedAt": "2026-12-27T16:19:50.328Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "categoryBoards": 28,
   "categoriesWithProducts": 28,
-  "totalProducts": 1550,
-  "lastUpdated": "2026-12-26T13:08:59.221Z",
+  "totalProducts": 1579,
+  "lastUpdated": "2026-12-27T14:49:40.322Z",
   "categories": [
     {
       "slug": "seo",
@@ -28,65 +28,65 @@
       "name": "Agents",
       "description": "Explore agent platforms, autonomous workflows, orchestration tools and practical AI agent products.",
       "url": "https://harpd.com/rank/category/agents/",
-      "productCount": 75,
+      "productCount": 76,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-25T21:11:09.082Z"
+      "updatedAt": "2026-12-27T03:49:21.445Z"
     },
     {
       "slug": "ai-media",
       "name": "AI Media",
       "description": "Discover tools for AI images, audio, video and creative media production.",
       "url": "https://harpd.com/rank/category/ai-media/",
-      "productCount": 304,
+      "productCount": 311,
       "rankedProductCount": 1,
       "totalRankPoints": 368,
       "state": "ACTIVE",
       "topRankOpen": false,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-26T11:53:02.349Z"
+      "updatedAt": "2026-12-27T10:08:23.565Z"
     },
     {
       "slug": "marketing",
       "name": "Marketing",
       "description": "Explore products for campaigns, growth, analytics, attribution and customer communication.",
       "url": "https://harpd.com/rank/category/marketing/",
-      "productCount": 63,
+      "productCount": 64,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-25T05:59:05.241Z"
+      "updatedAt": "2026-12-27T00:45:31.300Z"
     },
     {
       "slug": "developer",
       "name": "Developer",
       "description": "Discover APIs, infrastructure, testing and productivity tools built for software teams.",
       "url": "https://harpd.com/rank/category/developer/",
-      "productCount": 139,
+      "productCount": 141,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-26T02:26:59.672Z"
+      "updatedAt": "2026-12-27T03:48:57.025Z"
     },
     {
       "slug": "productivity",
       "name": "Productivity",
       "description": "Explore focused products that help people organize, automate and finish work.",
       "url": "https://harpd.com/rank/category/productivity/",
-      "productCount": 81,
+      "productCount": 82,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-26T09:49:33.613Z"
+      "updatedAt": "2026-12-27T10:08:34.097Z"
     },
     {
       "slug": "people",
@@ -106,26 +106,26 @@
       "name": "Design",
       "description": "Discover design tools for interfaces, graphics, prototypes, assets and visual collaboration.",
       "url": "https://harpd.com/rank/category/design/",
-      "productCount": 84,
+      "productCount": 87,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-26T12:16:42.410Z"
+      "updatedAt": "2026-12-27T12:03:13.828Z"
     },
     {
       "slug": "social",
       "name": "Social",
       "description": "Explore products for social media management, scheduling, engagement and audience growth.",
       "url": "https://harpd.com/rank/category/social/",
-      "productCount": 30,
+      "productCount": 33,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-25T04:21:50.680Z"
+      "updatedAt": "2026-12-27T14:49:40.322Z"
     },
     {
       "slug": "writing",
@@ -171,39 +171,39 @@
       "name": "Games",
       "description": "Explore games, interactive experiences and tools for making or playing them.",
       "url": "https://harpd.com/rank/category/games/",
-      "productCount": 74,
+      "productCount": 80,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-25T06:45:17.586Z"
+      "updatedAt": "2026-12-27T13:04:50.232Z"
     },
     {
       "slug": "education",
       "name": "Education",
       "description": "Discover learning platforms, courses, tutors and study tools for students and educators.",
       "url": "https://harpd.com/rank/category/education/",
-      "productCount": 56,
+      "productCount": 57,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-15T00:44:54.170Z",
-      "updatedAt": "2026-12-24T11:19:50.658Z"
+      "updatedAt": "2026-12-27T00:38:34.864Z"
     },
     {
       "slug": "health",
       "name": "Health",
       "description": "Explore fitness, wellness, mental health and personal health tracking products.",
       "url": "https://harpd.com/rank/category/health/",
-      "productCount": 32,
+      "productCount": 33,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-23T19:19:21.696Z"
+      "updatedAt": "2026-12-26T18:05:34.316Z"
     },
     {
       "slug": "ecommerce",
@@ -275,26 +275,26 @@
       "name": "Agencies",
       "description": "Explore client-management, reporting and delivery tools built for agencies and studios.",
       "url": "https://harpd.com/rank/category/agencies/",
-      "productCount": 5,
+      "productCount": 6,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-22T01:23:54.287Z"
+      "updatedAt": "2026-12-27T14:02:22.594Z"
     },
     {
       "slug": "security",
       "name": "Security",
       "description": "Discover vulnerability scanning, monitoring, identity and privacy-protection products.",
       "url": "https://harpd.com/rank/category/security/",
-      "productCount": 10,
+      "productCount": 11,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-08-27T05:51:37.802Z",
-      "updatedAt": "2026-12-19T04:44:10.519Z"
+      "updatedAt": "2026-12-27T13:14:22.991Z"
     },
     {
       "slug": "travel",
@@ -366,13 +366,13 @@
       "name": "Other",
       "description": "Explore the products that do not yet fit a defined Harpd category.",
       "url": "https://harpd.com/rank/category/other/",
-      "productCount": 246,
+      "productCount": 247,
       "rankedProductCount": 0,
       "totalRankPoints": 0,
       "state": "LISTED_NO_RP",
       "topRankOpen": true,
       "createdAt": "2026-09-09T07:06:40.831Z",
-      "updatedAt": "2026-12-25T02:10:57.141Z"
+      "updatedAt": "2026-12-27T10:24:32.308Z"
     }
   ]
 }

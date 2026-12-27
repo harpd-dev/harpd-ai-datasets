@@ -1,7 +1,7 @@
 {
   "name": "Harpd AI Datasets",
   "version": "2026.12",
-  "updatedAt": "2026-12-26T15:44:49.571Z",
+  "updatedAt": "2026-12-27T16:19:51.852Z",
   "source": "https://harpd.com/",
   "canonical": "https://harpd.com/data/",
   "license": "CC BY 4.0",
@@ -17,12 +17,12 @@
       "csv": "data/products/products.csv",
       "schema": "schema/product.schema.json",
       "sourceUrl": "https://harpd.com/data/products.json",
-      "recordCount": 1550,
+      "recordCount": 1579,
       "license": "CC BY 4.0",
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "rankings-overall",
@@ -32,12 +32,12 @@
       "csv": "data/rankings/overall.csv",
       "schema": "schema/ranking.schema.json",
       "sourceUrl": "https://harpd.com/data/rank.json",
-      "recordCount": 1550,
+      "recordCount": 1579,
       "license": "CC BY 4.0",
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "rankings-monthly",
@@ -47,12 +47,12 @@
       "csv": "data/rankings/monthly.csv",
       "schema": "schema/ranking.schema.json",
       "sourceUrl": "https://harpd.com/rank/",
-      "recordCount": 1550,
+      "recordCount": 1579,
       "license": "CC BY 4.0",
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "rankings-weekly",
@@ -62,12 +62,12 @@
       "csv": "data/rankings/weekly.csv",
       "schema": "schema/ranking.schema.json",
       "sourceUrl": "https://harpd.com/rank/",
-      "recordCount": 1550,
+      "recordCount": 1579,
       "license": "CC BY 4.0",
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "ai-market-index",
@@ -82,7 +82,7 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "ai-agent-index",
@@ -97,7 +97,7 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "developer-tools-index",
@@ -112,7 +112,7 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "ai-tools-index",
@@ -127,7 +127,7 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "research-index",
@@ -142,7 +142,7 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "evidence",
@@ -157,7 +157,7 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     },
     {
       "id": "categories",
@@ -172,39 +172,39 @@
       "attribution": "Harpd (https://harpd.com)",
       "canonicalUrl": "https://harpd.com/data/",
       "citationUrl": "https://harpd.com/data/",
-      "updatedAt": "2026-12-26T15:44:49.571Z"
+      "updatedAt": "2026-12-27T16:19:51.852Z"
     }
   ],
   "files": [
     {
       "path": "data/products/products.json",
-      "bytes": 957703,
-      "sha256": "a4a9ba6e4eaf69eb916239830609e11f9214c0a166220251a1015bdd4eca4ef6"
+      "bytes": 979616,
+      "sha256": "c12e9cfe835a0e16bc28f793ab8ec4aaa35b05ff17b719a1388dcad2fba7b160"
     },
     {
       "path": "data/rankings/overall.json",
-      "bytes": 541498,
-      "sha256": "0bd596cf47f396c3f4fc2c29b3925b93ef0b828c04d580eb0c8e037c05f13ee4"
+      "bytes": 552411,
+      "sha256": "1a6f31d73681755825981536e7aefbef74408e16de9c87f7b24d3c3897fe0e6d"
     },
     {
       "path": "data/rankings/categories.json",
       "bytes": 13346,
-      "sha256": "7b29715f82358be6ad89f413267bf5b8552c42602b1c43313a9020cc82835639"
+      "sha256": "39a32fb300d30029d8804dfc8bd60dbc2b4ed268f19c425e0400c3f207196e33"
     },
     {
       "path": "data/research/ai-market-index.json",
-      "bytes": 11879,
-      "sha256": "53cd1c58f0158d7ce1002d1e51a6fd7b9644f850cbcac17d02ef2833b6ad92d4"
+      "bytes": 11881,
+      "sha256": "58bf3ad85d1a2c569bc55e0f529d70e18add50ee2935dec187494c746db5d652"
     },
     {
       "path": "data/research/research.json",
       "bytes": 2584,
-      "sha256": "85b4751bfa5acc4f436f8244ebca2f6bc0fa050851c92b23ee6749b61733bbb3"
+      "sha256": "d4a22ab8ad6ae4ca42c16673c170aa4f623e00de81072cd7944bf780577542ee"
     },
     {
       "path": "data/evidence/evidence.json",
       "bytes": 26302,
-      "sha256": "1783e139fd8e4ed8ffcb1b87b134a345b36f0063048c0980e9f6370dd2cc1899"
+      "sha256": "7844e440b8a5e94453147951c804f34877335668afff9ebdf8f62183ad200b81"
     },
     {
       "path": "data/research/ai-agent-index.json",
@@ -238,43 +238,43 @@
     },
     {
       "path": "data/rankings/monthly.json",
-      "bytes": 541410,
-      "sha256": "729d58a9bd530953ce4cfc4d6b661bec7d35077a851c01a7d589378a60186ca3"
+      "bytes": 552323,
+      "sha256": "b9552ef6d022c36dff203537f14d399ffcb5d10eee02d1c8add8450d9c0a4a11"
     },
     {
       "path": "data/rankings/monthly.csv",
-      "bytes": 230874,
-      "sha256": "1b01826f88072cdc0ba05a56e314c005af9afd0a6cfd517cc5c72e1be4ffd1b3"
+      "bytes": 235987,
+      "sha256": "9f1c27ab4c7d080024d413bc76f8891feb5a452d7fefc7df79a0bcbd77b9b488"
     },
     {
       "path": "data/rankings/weekly.json",
-      "bytes": 541410,
-      "sha256": "bec6a2ae73cde51d6931b11aa0554c64c476d77970a3652b7b7d8cdb973eb9a9"
+      "bytes": 552323,
+      "sha256": "16120713802903225048f386c4ceecd1c02da72d80b0671cb2224c734ca8433f"
     },
     {
       "path": "data/rankings/weekly.csv",
-      "bytes": 230874,
-      "sha256": "1b01826f88072cdc0ba05a56e314c005af9afd0a6cfd517cc5c72e1be4ffd1b3"
+      "bytes": 235987,
+      "sha256": "9f1c27ab4c7d080024d413bc76f8891feb5a452d7fefc7df79a0bcbd77b9b488"
     },
     {
       "path": "data/evidence/evidence-claims.csv",
       "bytes": 3134,
-      "sha256": "2204451758933c3f8f4d1c9d27359042a31a5374be8a8de90c281156eea24580"
+      "sha256": "1b6e60024084aa457f3a22e22aa4361a8f8e891e6c4cb65c0a9c945e16976a33"
     },
     {
       "path": "data/products/products.csv",
-      "bytes": 541574,
-      "sha256": "397035f8ded0fb14f1f6a4ddca8e0926e7094d0896bd9f261ded1d53b8a2838e"
+      "bytes": 555701,
+      "sha256": "a5c6c7043778d7f1fffc6cbbe0e423c4e310f8cb395813a4cb4cee3b683d1839"
     },
     {
       "path": "data/rankings/overall.csv",
-      "bytes": 230874,
-      "sha256": "1b01826f88072cdc0ba05a56e314c005af9afd0a6cfd517cc5c72e1be4ffd1b3"
+      "bytes": 235987,
+      "sha256": "9f1c27ab4c7d080024d413bc76f8891feb5a452d7fefc7df79a0bcbd77b9b488"
     },
     {
       "path": "data/research/ai-market-index.csv",
-      "bytes": 5157,
-      "sha256": "df75c939607d541a556b568804df76eb84a84d1eb63023656fdc758e69044a62"
+      "bytes": 5159,
+      "sha256": "03e70d1053f84ce7f61b2cf9503c4ae38ca81d78820729fa496a97da1fba7c00"
     },
     {
       "path": "data/research/research.csv",
