@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T20:08:18.964Z",
+  "generatedAt": "2026-12-29T17:22:39.087Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1604,
+  "totalProducts": 1618,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-28T18:45:45.229Z",
+  "lastUpdated": "2026-12-29T16:57:42.572Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 318,
+      "productCount": 323,
       "totalRankPoints": 368,
-      "productShare": 19.8,
+      "productShare": 20,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -32,7 +32,7 @@
       "categoryName": "Other",
       "productCount": 250,
       "totalRankPoints": 0,
-      "productShare": 15.6,
+      "productShare": 15.5,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -45,7 +45,7 @@
     {
       "category": "developer",
       "categoryName": "Developer",
-      "productCount": 144,
+      "productCount": 145,
       "totalRankPoints": 0,
       "productShare": 9,
       "pointsShare": 0,
@@ -60,7 +60,7 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 90,
+      "productCount": 91,
       "totalRankPoints": 0,
       "productShare": 5.6,
       "pointsShare": 0,
@@ -75,7 +75,7 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 90,
+      "productCount": 91,
       "totalRankPoints": 0,
       "productShare": 5.6,
       "pointsShare": 0,
@@ -90,9 +90,9 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 84,
+      "productCount": 86,
       "totalRankPoints": 0,
-      "productShare": 5.2,
+      "productShare": 5.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Notion",
@@ -120,9 +120,9 @@
     {
       "category": "agents",
       "categoryName": "Agents",
-      "productCount": 76,
+      "productCount": 77,
       "totalRankPoints": 0,
-      "productShare": 4.7,
+      "productShare": 4.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "Claude",
@@ -135,7 +135,7 @@
     {
       "category": "marketing",
       "categoryName": "Marketing",
-      "productCount": 64,
+      "productCount": 65,
       "totalRankPoints": 0,
       "productShare": 4,
       "pointsShare": 0,
@@ -150,7 +150,7 @@
     {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 57,
+      "productCount": 58,
       "totalRankPoints": 0,
       "productShare": 3.6,
       "pointsShare": 0,
@@ -225,7 +225,7 @@
     {
       "category": "writing",
       "categoryName": "Writing",
-      "productCount": 30,
+      "productCount": 31,
       "totalRankPoints": 0,
       "productShare": 1.9,
       "pointsShare": 0,
