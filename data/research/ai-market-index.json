@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T17:07:12.899Z",
+  "generatedAt": "2026-12-31T17:19:08.179Z",
   "source": "Harpd Rank",
   "methodology": "https://harpd.com/rank/methodology/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "count": 28,
   "scope": "market-index",
-  "totalProducts": 1662,
+  "totalProducts": 1684,
   "totalRankPoints": 368,
   "categoryCount": 28,
-  "lastUpdated": "2026-12-30T16:59:23.028Z",
+  "lastUpdated": "2026-12-31T14:54:46.565Z",
   "disclosure": "Market share here means share of Harpd Rank participation, not share of the global software market.",
   "categories": [
     {
       "category": "ai-media",
       "categoryName": "AI Media",
-      "productCount": 342,
+      "productCount": 349,
       "totalRankPoints": 368,
-      "productShare": 20.6,
+      "productShare": 20.7,
       "pointsShare": 100,
       "topProduct": {
         "name": "imgkit",
@@ -32,7 +32,7 @@
       "categoryName": "Other",
       "productCount": 252,
       "totalRankPoints": 0,
-      "productShare": 15.2,
+      "productShare": 15,
       "pointsShare": 0,
       "topProduct": {
         "name": "BuildAI.Space",
@@ -47,7 +47,7 @@
       "categoryName": "Developer",
       "productCount": 147,
       "totalRankPoints": 0,
-      "productShare": 8.8,
+      "productShare": 8.7,
       "pointsShare": 0,
       "topProduct": {
         "name": "Cursor",
@@ -60,7 +60,7 @@
     {
       "category": "design",
       "categoryName": "Design",
-      "productCount": 95,
+      "productCount": 96,
       "totalRankPoints": 0,
       "productShare": 5.7,
       "pointsShare": 0,
@@ -75,7 +75,7 @@
     {
       "category": "audio",
       "categoryName": "Audio",
-      "productCount": 94,
+      "productCount": 96,
       "totalRankPoints": 0,
       "productShare": 5.7,
       "pointsShare": 0,
@@ -90,9 +90,9 @@
     {
       "category": "productivity",
       "categoryName": "Productivity",
-      "productCount": 87,
+      "productCount": 90,
       "totalRankPoints": 0,
-      "productShare": 5.2,
+      "productShare": 5.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Notion",
@@ -105,9 +105,9 @@
     {
       "category": "games",
       "categoryName": "Games",
-      "productCount": 83,
+      "productCount": 88,
       "totalRankPoints": 0,
-      "productShare": 5,
+      "productShare": 5.2,
       "pointsShare": 0,
       "topProduct": {
         "name": "Degen Idle",
@@ -150,9 +150,9 @@
     {
       "category": "education",
       "categoryName": "Education",
-      "productCount": 59,
+      "productCount": 60,
       "totalRankPoints": 0,
-      "productShare": 3.5,
+      "productShare": 3.6,
       "pointsShare": 0,
       "topProduct": {
         "name": "1001 Record",
@@ -167,7 +167,7 @@
       "categoryName": "SEO",
       "productCount": 56,
       "totalRankPoints": 0,
-      "productShare": 3.4,
+      "productShare": 3.3,
       "pointsShare": 0,
       "topProduct": {
         "name": "Semrush",
@@ -227,7 +227,7 @@
       "categoryName": "Writing",
       "productCount": 31,
       "totalRankPoints": 0,
-      "productShare": 1.9,
+      "productShare": 1.8,
       "pointsShare": 0,
       "topProduct": {
         "name": "1Transcribe",
@@ -315,7 +315,7 @@
     {
       "category": "security",
       "categoryName": "Security",
-      "productCount": 11,
+      "productCount": 12,
       "totalRankPoints": 0,
       "productShare": 0.7,
       "pointsShare": 0,
@@ -326,6 +326,21 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/security/"
+    },
+    {
+      "category": "real-estate",
+      "categoryName": "Real Estate",
+      "productCount": 10,
+      "totalRankPoints": 0,
+      "productShare": 0.6,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Homies",
+        "slug": "homies",
+        "url": "https://harpd.com/rank/homies/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/real-estate/"
     },
     {
       "category": "crypto",
@@ -341,21 +356,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/crypto/"
-    },
-    {
-      "category": "real-estate",
-      "categoryName": "Real Estate",
-      "productCount": 9,
-      "totalRankPoints": 0,
-      "productShare": 0.5,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Homies",
-        "slug": "homies",
-        "url": "https://harpd.com/rank/homies/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/real-estate/"
     },
     {
       "category": "leaderboards",
@@ -388,6 +388,21 @@
       "boardUrl": "https://harpd.com/rank/category/news/"
     },
     {
+      "category": "people",
+      "categoryName": "People",
+      "productCount": 7,
+      "totalRankPoints": 0,
+      "productShare": 0.4,
+      "pointsShare": 0,
+      "topProduct": {
+        "name": "Face Rater",
+        "slug": "face-rater-97cf4d6a",
+        "url": "https://harpd.com/rank/face-rater-97cf4d6a/",
+        "rankPoints": 0
+      },
+      "boardUrl": "https://harpd.com/rank/category/people/"
+    },
+    {
       "category": "agencies",
       "categoryName": "Agencies",
       "productCount": 6,
@@ -401,21 +416,6 @@
         "rankPoints": 0
       },
       "boardUrl": "https://harpd.com/rank/category/agencies/"
-    },
-    {
-      "category": "people",
-      "categoryName": "People",
-      "productCount": 6,
-      "totalRankPoints": 0,
-      "productShare": 0.4,
-      "pointsShare": 0,
-      "topProduct": {
-        "name": "Face Rater",
-        "slug": "face-rater-97cf4d6a",
-        "url": "https://harpd.com/rank/face-rater-97cf4d6a/",
-        "rankPoints": 0
-      },
-      "boardUrl": "https://harpd.com/rank/category/people/"
     },
     {
       "category": "domains",
